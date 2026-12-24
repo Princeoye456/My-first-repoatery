@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shadow — Portfolio</title>
+<meta name="description" content="Shadow's professional portfolio and first GitHub project.">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family: Arial, Helvetica, sans-serif; background:#0b0f19; color:#e8ecf4; line-height:1.6; }
+  header { padding:22px 8%; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #1e293b; }
+  .logo { font-size:24px; font-weight:700; letter-spacing:2px; }
+  .logo span { color:#f59e0b; }
+  nav a { color:#cbd5e1; text-decoration:none; margin-left:24px; font-size:15px; }
+  nav a:hover { color:#f59e0b; }
+  .hero { padding:90px 8% 70px; text-align:center; background:radial-gradient(circle at top, #1e293b 0%, #0b0f19 60%); }
+  .badge { display:inline-block; padding:6px 14px; border:1px solid #f59e0b; color:#fbbf24; border-radius:999px; font-size:13px; letter-spacing:1px; text-transform:uppercase; }
+  h1 { font-size:56px; margin:22px 0 10px; }
+  h1 span { color:#f59e0b; }
+  .tagline { max-width:640px; margin:0 auto; color:#94a3b8; font-size:18px; }
+  .btn { display:inline-block; margin-top:30px; padding:13px 28px; background:#f59e0b; color:#111827; font-weight:700; text-decoration:none; border-radius:10px; }
+  .btn:hover { background:#fbbf24; }
+  section { padding:60px 8%; max-width:1100px; margin:0 auto; }
+  h2 { font-size:30px; margin-bottom:18px; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:20px; }
+  .card { background:#111827; border:1px solid #1e293b; border-radius:16px; padding:26px; }
+  .card h3 { margin-bottom:10px; color:#fbbf24; }
+  .card p { color:#94a3b8; font-size:15px; }
+  footer { text-align:center; padding:28px; color:#64748b; border-top:1px solid #1e293b; font-size:14px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">SHADOW<span>.</span></div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="https://github.com/Princeoye456">GitHub</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="badge">Welcome to my portfolio</div>
+    <h1>Hi, I'm <span>Shadow</span></h1>
+    <p class="tagline">Building clean, modern and professional projects — one step at a time. This is my first GitHub repository and the start of the journey.</p>
+    <a class="btn" href="#projects">View My Work</a>
+  </div>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p style="color:#94a3b8; max-width:760px;">I am learning, building and improving every day. My focus is on creating work that looks professional, works smoothly, and keeps getting better with every project.</p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>My First Repository</h3>
+        <p>My first step on GitHub — a professional portfolio page built with HTML and CSS.</p>
+      </div>
+      <div class="card">
+        <h3>Coming Soon</h3>
+        <p>More projects are on the way. Stay tuned for new ideas, tools and websites.</p>
+      </div>
+      <div class="card">
+        <h3>Skills</h3>
+        <p>HTML, CSS, GitHub, and a growing interest in building modern digital experiences.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 Shadow · Built with passion</footer>
+</body>
+</html>
