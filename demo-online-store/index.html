@@ -3,153 +3,403 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nova Store — Shop Smart, Live Better</title>
-<meta name="description" content="Demo online store website by Shadow: Nova Store — quality products, fair prices, cash on delivery across Pakistan.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛍️</text></svg>">
+<title>Nova Store Premium — Shop Smart, Live Better</title>
+<meta name="description" content="Premium demo online store by Shadow: Nova Store — cart, checkout and orders demo with a luxury dark theme.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👑</text></svg>">
 <style>
-  :root{--bg:#f8fafc;--panel:#fff;--ink:#0f172a;--muted:#64748b;--accent:#6d28d9;--accent2:#7c3aed;--line:#e2e8f0;--good:#059669}
+  :root{--bg:#0a0a12;--panel:#14141f;--panel2:#1b1b2a;--ink:#f5f0e6;--muted:#a8a29e;--gold:#d4af37;--gold2:#f1d27a;--line:#2a2a3d;--good:#34d399}
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{font-family:Inter,Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
-  header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);
+  header{position:sticky;top:0;z-index:30;background:rgba(10,10,18,.92);backdrop-filter:blur(10px);
     padding:16px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
-  .logo{font-size:24px;font-weight:800;text-decoration:none;color:var(--ink)}
-  .logo span{color:var(--accent)}
-  nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:15px}
-  nav a:hover{color:var(--accent)}
-  .cart{background:var(--accent);color:#fff!important;padding:9px 16px;border-radius:999px;font-weight:700}
-  .hero{padding:86px 8% 66px;text-align:center;background:linear-gradient(180deg,#ede9fe,var(--bg))}
-  .badge{display:inline-block;padding:6px 14px;border:1px solid var(--accent);color:var(--accent);
-    border-radius:999px;font-size:13px;letter-spacing:1px;text-transform:uppercase;font-weight:700}
-  h1{font-size:clamp(38px,7vw,58px);line-height:1.12;margin:22px auto 14px;max-width:800px}
-  h1 span{color:var(--accent)}
+  .logo{font-size:24px;font-weight:800;text-decoration:none;color:var(--ink);letter-spacing:1px}
+  .logo span{color:var(--gold)}
+  nav{display:flex;align-items:center;gap:22px}
+  nav a{color:var(--muted);text-decoration:none;font-size:15px}
+  nav a:hover{color:var(--gold2)}
+  .cart-btn{background:linear-gradient(135deg,var(--gold),#b8912a);color:#171106;border:none;padding:10px 18px;
+    border-radius:999px;font-weight:800;cursor:pointer;font-size:14px}
+  .hero{padding:92px 8% 70px;text-align:center;
+    background:radial-gradient(circle at 50% -10%,rgba(212,175,55,.28),transparent 55%),radial-gradient(circle at top,#1b1b2a,var(--bg) 65%)}
+  .badge{display:inline-block;padding:6px 14px;border:1px solid var(--gold);color:var(--gold2);
+    border-radius:999px;font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:700}
+  h1{font-family:Georgia,serif;font-size:clamp(40px,7vw,64px);line-height:1.1;margin:22px auto 14px;max-width:840px;font-weight:600}
+  h1 span{color:var(--gold);font-style:italic}
   .tagline{max-width:640px;margin:0 auto;color:var(--muted);font-size:18px}
   .actions{margin-top:30px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-  .btn{display:inline-block;padding:13px 28px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;border-radius:10px;border:none;cursor:pointer;font-size:15px}
-  .btn:hover{background:var(--accent2)}
-  .btn.secondary{background:#fff;color:var(--ink);border:1px solid var(--line)}
+  .btn{display:inline-block;padding:13px 28px;background:linear-gradient(135deg,var(--gold),#b8912a);color:#171106;
+    font-weight:800;text-decoration:none;border-radius:999px;border:none;cursor:pointer;font-size:15px}
+  .btn:hover{filter:brightness(1.08)}
+  .btn.secondary{background:transparent;color:var(--ink);border:1px solid var(--line)}
   .perks{margin-top:34px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;color:var(--muted);font-size:14px}
-  .perks span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px}
-  section{padding:60px 8%;max-width:1120px;margin:0 auto}
-  .kicker{color:var(--accent);text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:700}
-  h2{font-size:32px;margin:8px 0 14px}
+  .perks span{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
+  section{padding:62px 8%;max-width:1140px;margin:0 auto}
+  .kicker{color:var(--gold);text-transform:uppercase;letter-spacing:3px;font-size:13px;font-weight:700}
+  h2{font-family:Georgia,serif;font-size:34px;margin:8px 0 14px;font-weight:600}
   .lead{color:var(--muted);max-width:720px;margin-bottom:26px}
+  .toolbar{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+  .search{flex:1;min-width:220px;padding:12px 16px;border-radius:999px;border:1px solid var(--line);
+    background:var(--panel);color:var(--ink);font-size:15px}
+  .search:focus{outline:2px solid var(--gold)}
+  select{padding:12px 16px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:14px}
   .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
-  .filter{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:600;font-size:14px}
-  .filter.active{background:var(--accent);color:#fff;border-color:var(--accent)}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
-  .product{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column}
-  .thumb{font-size:56px;text-align:center;background:#f5f3ff;border-radius:14px;padding:26px 0;margin-bottom:16px}
-  .cat{color:var(--accent);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px}
-  .product h3{margin:6px 0 8px;font-size:18px}
+  .filter{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;font-weight:600;font-size:14px}
+  .filter.active{background:linear-gradient(135deg,var(--gold),#b8912a);color:#171106;border-color:var(--gold)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+  .product{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);
+    border-radius:20px;padding:24px;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+  .product:hover{transform:translateY(-4px);border-color:rgba(212,175,55,.55)}
+  .thumb{font-size:58px;text-align:center;background:radial-gradient(circle,rgba(212,175,55,.18),#10101a);
+    border-radius:16px;padding:28px 0;margin-bottom:16px}
+  .cat{color:var(--gold);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px}
+  .product h3{margin:6px 0 8px;font-size:19px}
+  .stars{color:var(--gold2);font-size:14px;margin-bottom:8px}
   .product p{color:var(--muted);font-size:14px;flex:1}
   .price-row{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
-  .price{font-weight:800;font-size:18px}
+  .price{font-weight:800;font-size:18px;color:var(--gold2)}
   .old{color:var(--muted);text-decoration:line-through;font-size:14px;margin-left:6px}
-  .add{padding:9px 16px;border:none;border-radius:8px;background:var(--accent);color:#fff;font-weight:700;cursor:pointer}
-  .add:hover{background:var(--accent2)}
+  .add{padding:10px 18px;border:none;border-radius:999px;background:linear-gradient(135deg,var(--gold),#b8912a);
+    color:#171106;font-weight:800;cursor:pointer}
   .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
   .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px}
   .card h3{margin-bottom:8px}
   .card p{color:var(--muted);font-size:15px}
-  .cta{background:var(--ink);color:#f8fafc;border-radius:20px;padding:44px;text-align:center}
-  .cta p{color:#cbd5e1;max-width:600px;margin:0 auto}
+  .cta{background:linear-gradient(135deg,#1b1b2a,#14141f);border:1px solid rgba(212,175,55,.4);
+    border-radius:22px;padding:46px;text-align:center}
+  .cta p{color:var(--muted);max-width:600px;margin:0 auto}
   footer{text-align:center;padding:28px;color:var(--muted);border-top:1px solid var(--line);font-size:14px}
-  footer a{color:var(--accent)}
-  .toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--ink);color:#fff;
-    padding:13px 22px;border-radius:999px;font-weight:600;transition:transform .3s;z-index:20}
+  footer a{color:var(--gold2)}
+  /* Cart drawer */
+  .overlay{position:fixed;inset:0;background:rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .25s;z-index:40}
+  .overlay.show{opacity:1;pointer-events:auto}
+  .drawer{position:fixed;top:0;right:0;height:100dvh;width:min(420px,92vw);background:var(--panel);z-index:50;
+    transform:translateX(105%);transition:transform .3s;display:flex;flex-direction:column;border-left:1px solid var(--line)}
+  .drawer.show{transform:translateX(0)}
+  .drawer-head{padding:20px 22px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+  .drawer-head h3{font-size:20px}
+  .close{background:none;border:none;color:var(--ink);font-size:22px;cursor:pointer}
+  .drawer-body{flex:1;overflow:auto;padding:18px 22px}
+  .cart-item{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center}
+  .cart-item .thumb-sm{font-size:30px;background:#10101a;border-radius:12px;padding:10px}
+  .cart-item h4{font-size:15px}
+  .cart-item .unit{color:var(--muted);font-size:13px}
+  .qty{display:flex;align-items:center;gap:10px;margin-top:6px}
+  .qty button{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);background:var(--panel2);color:var(--ink);cursor:pointer}
+  .remove{margin-left:auto;background:none;border:none;color:#f87171;cursor:pointer;font-size:13px}
+  .empty{color:var(--muted);text-align:center;padding:40px 0}
+  .drawer-foot{padding:20px 22px;border-top:1px solid var(--line)}
+  .total-row{display:flex;justify-content:space-between;margin-bottom:8px;color:var(--muted)}
+  .total-row.grand{color:var(--ink);font-weight:800;font-size:18px}
+  .drawer-foot .btn{width:100%;margin-top:12px}
+  /* Checkout modal */
+  .modal{position:fixed;inset:0;z-index:60;display:none;align-items:center;justify-content:center;padding:18px}
+  .modal.show{display:flex}
+  .modal-card{background:var(--panel);border:1px solid var(--line);border-radius:22px;width:min(520px,100%);
+    max-height:92dvh;overflow:auto;padding:30px;position:relative;z-index:61}
+  .modal-card h3{font-size:24px;margin-bottom:6px}
+  .modal-card .sub{color:var(--muted);font-size:14px;margin-bottom:20px}
+  label{display:block;font-size:14px;font-weight:600;margin:14px 0 6px}
+  input,textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);
+    background:var(--panel2);color:var(--ink);font-size:15px}
+  input:focus,textarea:focus{outline:2px solid var(--gold)}
+  .pay-options{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+  .pay{border:1px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;text-align:center;font-weight:600}
+  .pay.active{border-color:var(--gold);color:var(--gold2)}
+  .success{text-align:center;padding:16px 0}
+  .success .big{font-size:56px}
+  .order-id{display:inline-block;margin:14px 0;padding:8px 16px;border:1px dashed var(--gold);
+    border-radius:999px;color:var(--gold2);font-weight:800}
+  .toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--gold);
+    color:#171106;padding:13px 22px;border-radius:999px;font-weight:800;transition:transform .3s;z-index:70}
   .toast.show{transform:translateX(-50%) translateY(0)}
-  @media(max-width:640px){header{padding:14px 5%}nav a{margin-left:12px;font-size:13px}.hero{padding:64px 5% 52px}section{padding:48px 5%}.cta{padding:32px 22px}}
+  @media(max-width:640px){header{padding:14px 5%}nav{gap:12px}nav a{font-size:13px}.hero{padding:66px 5% 52px}section{padding:48px 5%}.cta{padding:32px 22px}}
 </style>
 </head>
 <body>
 <header>
-  <a class="logo" href="#top">Nova<span>Store</span></a>
+  <a class="logo" href="#top">Nova<span>Store</span> 👑</a>
   <nav aria-label="Main navigation">
-    <a href="#shop">Shop</a><a href="#why">Why Us</a><a href="#support">Support</a>
-    <a class="cart" href="#shop" aria-label="Cart">🛒 Cart (<span id="cartCount">0</span>)</a>
+    <a href="#shop">Shop</a><a href="#why">Why Us</a><a href="#orders">My Orders</a>
+    <button class="cart-btn" id="openCart" aria-label="Open cart">🛒 Cart (<span id="cartCount">0</span>)</button>
   </nav>
 </header>
 <main id="top">
   <div class="hero">
-    <div class="badge">Cash on delivery · Pakistan wide</div>
-    <h1>Shop smart. <span>Live better.</span></h1>
-    <p class="tagline">Quality everyday products at fair prices — delivered to your door, with cash on delivery and easy returns.</p>
+    <div class="badge">Premium Collection · Cash on Delivery</div>
+    <h1>Luxury shopping, <span>delivered to your door</span></h1>
+    <p class="tagline">Nova Store Premium — quality products, a smooth cart and checkout experience, and orders you can track right here.</p>
     <div class="actions">
-      <a class="btn" href="#shop">Shop Now</a>
-      <a class="btn secondary" href="#why">Why Nova Store?</a>
+      <a class="btn" href="#shop">Shop the Collection</a>
+      <a class="btn secondary" href="#orders">Track My Orders</a>
     </div>
     <div class="perks">
-      <span>🚚 Fast delivery</span><span>💵 Cash on delivery</span><span>↩️ Easy 7-day returns</span><span>✅ Quality checked</span>
+      <span>🚚 Fast delivery</span><span>💵 Cash on delivery</span><span>↩️ Easy 7-day returns</span><span>👑 Premium quality</span>
     </div>
   </div>
 
   <section id="shop">
-    <p class="kicker">Shop</p>
-    <h2>Featured products</h2>
-    <p class="lead">Demo products and prices shown for design purposes. Use the filters and try adding items to the cart.</p>
+    <p class="kicker">Premium Shop</p>
+    <h2>Featured collection</h2>
+    <p class="lead">Demo store with a full shopping flow: search, filter, sort, cart, checkout and order confirmation.</p>
+    <div class="toolbar">
+      <input class="search" id="search" type="search" placeholder="Search products…" aria-label="Search products">
+      <select id="sort" aria-label="Sort products">
+        <option value="featured">Sort: Featured</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+        <option value="rating">Top Rated</option>
+      </select>
+    </div>
     <div class="filters" role="group" aria-label="Product filters">
       <button class="filter active" data-filter="all">All</button>
       <button class="filter" data-filter="tech">Tech</button>
       <button class="filter" data-filter="home">Home</button>
       <button class="filter" data-filter="fitness">Fitness</button>
     </div>
-    <div class="grid" id="products">
-      <article class="product" data-cat="tech"><div class="thumb">🎧</div><span class="cat">Tech</span><h3>Wireless Headphones</h3><p>Clear sound, comfortable fit, long battery for music and calls.</p><div class="price-row"><span><span class="price">Rs. 3,499</span><span class="old">Rs. 4,999</span></span><button class="add">Add</button></div></article>
-      <article class="product" data-cat="tech"><div class="thumb">⌚</div><span class="cat">Tech</span><h3>Smart Watch</h3><p>Track steps, sleep and notifications from your wrist.</p><div class="price-row"><span><span class="price">Rs. 4,999</span><span class="old">Rs. 6,499</span></span><button class="add">Add</button></div></article>
-      <article class="product" data-cat="home"><div class="thumb">💡</div><span class="cat">Home</span><h3>LED Desk Lamp</h3><p>Soft, adjustable light for study and work — easy on the eyes.</p><div class="price-row"><span><span class="price">Rs. 1,899</span><span class="old">Rs. 2,499</span></span><button class="add">Add</button></div></article>
-      <article class="product" data-cat="home"><div class="thumb">🧴</div><span class="cat">Home</span><h3>Steel Water Bottle</h3><p>Keeps water cold for hours. Strong, leak-proof, 1 litre.</p><div class="price-row"><span><span class="price">Rs. 1,299</span><span class="old">Rs. 1,799</span></span><button class="add">Add</button></div></article>
-      <article class="product" data-cat="fitness"><div class="thumb">🏋️</div><span class="cat">Fitness</span><h3>Adjustable Dumbbell</h3><p>One dumbbell, many weights. Perfect for home workouts.</p><div class="price-row"><span><span class="price">Rs. 5,999</span><span class="old">Rs. 7,999</span></span><button class="add">Add</button></div></article>
-      <article class="product" data-cat="fitness"><div class="thumb">🧘</div><span class="cat">Fitness</span><h3>Yoga Mat</h3><p>Thick, non-slip mat for yoga, stretching and exercise.</p><div class="price-row"><span><span class="price">Rs. 1,599</span><span class="old">Rs. 2,199</span></span><button class="add">Add</button></div></article>
-    </div>
+    <div class="grid" id="products"></div>
+    <p class="lead" id="noResults" style="display:none;margin-top:20px">No products match your search.</p>
   </section>
 
   <section id="why">
     <p class="kicker">Why Us</p>
-    <h2>Shopping without worry</h2>
+    <h2>The premium promise</h2>
     <div class="cards">
-      <article class="card"><h3>🚚 Fast Delivery</h3><p>Orders packed carefully and delivered across Pakistan.</p></article>
+      <article class="card"><h3>👑 Premium Quality</h3><p>Every product is checked before it is packed and sent.</p></article>
+      <article class="card"><h3>🚚 Fast Delivery</h3><p>Carefully packed orders, delivered across Pakistan.</p></article>
       <article class="card"><h3>💵 Cash on Delivery</h3><p>Pay only when your order reaches your door.</p></article>
       <article class="card"><h3>↩️ Easy Returns</h3><p>Changed your mind? Return within 7 days, no questions asked.</p></article>
-      <article class="card"><h3>✅ Quality Checked</h3><p>Every product is checked before it is packed and sent.</p></article>
     </div>
   </section>
 
-  <section id="support">
+  <section id="orders">
+    <p class="kicker">My Orders</p>
+    <h2>Your orders</h2>
+    <p class="lead">Orders you place in this demo are saved in your browser and shown here.</p>
+    <div class="cards" id="ordersList"></div>
+  </section>
+
+  <section>
     <div class="cta">
-      <p class="kicker" style="color:#c4b5fd">Support</p>
+      <p class="kicker">Premium Support</p>
       <h2>Questions about an order?</h2>
       <p>Our support team replies quickly on WhatsApp and email, 7 days a week.</p>
       <div class="actions"><a class="btn" href="#shop">Continue Shopping</a></div>
     </div>
   </section>
 </main>
-<footer>© 2026 Nova Store · Demo online store designed by <a href="../">Shadow</a></footer>
+<footer>© 2026 Nova Store Premium · Demo online store designed by <a href="../">Shadow</a></footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping cart">
+  <div class="drawer-head"><h3>Your Cart</h3><button class="close" id="closeCart" aria-label="Close cart">✕</button></div>
+  <div class="drawer-body" id="cartBody"></div>
+  <div class="drawer-foot" id="cartFoot"></div>
+</aside>
+
+<div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-label="Checkout">
+  <div class="modal-card" id="checkoutCard"></div>
+</div>
 <div class="toast" id="toast" role="status">Added to cart ✓</div>
+
 <script>
-  let count = 0;
-  const cartCount = document.getElementById('cartCount');
-  const toast = document.getElementById('toast');
+  const PRODUCTS = [
+    {id:1, emoji:'🎧', cat:'tech', name:'Wireless Headphones', desc:'Clear sound, comfortable fit, long battery for music and calls.', price:3499, old:4999, rating:4.8},
+    {id:2, emoji:'⌚', cat:'tech', name:'Smart Watch', desc:'Track steps, sleep and notifications from your wrist.', price:4999, old:6499, rating:4.7},
+    {id:3, emoji:'💡', cat:'home', name:'LED Desk Lamp', desc:'Soft, adjustable light for study and work — easy on the eyes.', price:1899, old:2499, rating:4.6},
+    {id:4, emoji:'🧴', cat:'home', name:'Steel Water Bottle', desc:'Keeps water cold for hours. Strong, leak-proof, 1 litre.', price:1299, old:1799, rating:4.9},
+    {id:5, emoji:'🏋️', cat:'fitness', name:'Adjustable Dumbbell', desc:'One dumbbell, many weights. Perfect for home workouts.', price:5999, old:7999, rating:4.8},
+    {id:6, emoji:'🧘', cat:'fitness', name:'Yoga Mat', desc:'Thick, non-slip mat for yoga, stretching and exercise.', price:1599, old:2199, rating:4.5}
+  ];
+  const DELIVERY = 250, FREE_ABOVE = 5000;
+  const fmt = n => 'Rs. ' + n.toLocaleString('en-PK');
+  let cart = JSON.parse(localStorage.getItem('novaCart') || '{}');
+  let orders = JSON.parse(localStorage.getItem('novaOrders') || '[]');
+  let activeFilter = 'all';
+
+  const grid = document.getElementById('products');
+  function renderProducts(){
+    const q = document.getElementById('search').value.trim().toLowerCase();
+    const sort = document.getElementById('sort').value;
+    let list = PRODUCTS.filter(p =>
+      (activeFilter === 'all' || p.cat === activeFilter) &&
+      (p.name.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q)));
+    if(sort === 'low') list.sort((a,b)=>a.price-b.price);
+    if(sort === 'high') list.sort((a,b)=>b.price-a.price);
+    if(sort === 'rating') list.sort((a,b)=>b.rating-a.rating);
+    grid.innerHTML = list.map(p => `
+      <article class="product">
+        <div class="thumb">${p.emoji}</div>
+        <span class="cat">${p.cat}</span>
+        <h3>${p.name}</h3>
+        <div class="stars">★★★★★ ${p.rating}</div>
+        <p>${p.desc}</p>
+        <div class="price-row">
+          <span><span class="price">${fmt(p.price)}</span><span class="old">${fmt(p.old)}</span></span>
+          <button class="add" data-add="${p.id}">Add to Cart</button>
+        </div>
+      </article>`).join('');
+    document.getElementById('noResults').style.display = list.length ? 'none' : '';
+    grid.querySelectorAll('[data-add]').forEach(b =>
+      b.addEventListener('click', () => addToCart(+b.dataset.add)));
+  }
+
+  function saveCart(){ localStorage.setItem('novaCart', JSON.stringify(cart)); }
+  function cartItems(){
+    return Object.entries(cart).map(([id,qty]) => ({...PRODUCTS.find(p=>p.id==id), qty})).filter(i=>i.name);
+  }
+  function addToCart(id){
+    cart[id] = (cart[id] || 0) + 1;
+    saveCart(); renderCart(); showToast('Added to cart ✓');
+  }
+  function setQty(id, qty){
+    if(qty <= 0) delete cart[id]; else cart[id] = qty;
+    saveCart(); renderCart();
+  }
+  function renderCart(){
+    const items = cartItems();
+    document.getElementById('cartCount').textContent = items.reduce((s,i)=>s+i.qty,0);
+    const body = document.getElementById('cartBody');
+    const foot = document.getElementById('cartFoot');
+    if(!items.length){
+      body.innerHTML = '<p class="empty">Your cart is empty.<br>Add something premium ✨</p>';
+      foot.innerHTML = '';
+      return;
+    }
+    body.innerHTML = items.map(i => `
+      <div class="cart-item">
+        <div class="thumb-sm">${i.emoji}</div>
+        <div>
+          <h4>${i.name}</h4>
+          <div class="unit">${fmt(i.price)} each</div>
+          <div class="qty">
+            <button data-dec="${i.id}" aria-label="Decrease quantity">−</button>
+            <span>${i.qty}</span>
+            <button data-inc="${i.id}" aria-label="Increase quantity">+</button>
+          </div>
+        </div>
+        <button class="remove" data-remove="${i.id}">Remove</button>
+      </div>`).join('');
+    const subtotal = items.reduce((s,i)=>s+i.price*i.qty,0);
+    const delivery = subtotal >= FREE_ABOVE ? 0 : DELIVERY;
+    foot.innerHTML = `
+      <div class="total-row"><span>Subtotal</span><span>${fmt(subtotal)}</span></div>
+      <div class="total-row"><span>Delivery ${delivery===0?'(FREE)':''}</span><span>${delivery===0?'Free':fmt(delivery)}</span></div>
+      <div class="total-row grand"><span>Total</span><span>${fmt(subtotal+delivery)}</span></div>
+      <button class="btn" id="checkoutBtn">Checkout</button>`;
+    body.querySelectorAll('[data-inc]').forEach(b=>b.onclick=()=>setQty(+b.dataset.inc,(cart[b.dataset.inc]||0)+1));
+    body.querySelectorAll('[data-dec]').forEach(b=>b.onclick=()=>setQty(+b.dataset.dec,(cart[b.dataset.dec]||0)-1));
+    body.querySelectorAll('[data-remove]').forEach(b=>b.onclick=()=>setQty(+b.dataset.remove,0));
+    document.getElementById('checkoutBtn').onclick = openCheckout;
+  }
+
+  const drawer = document.getElementById('drawer'), overlay = document.getElementById('overlay');
+  function openDrawer(){ drawer.classList.add('show'); overlay.classList.add('show'); }
+  function closeDrawer(){ drawer.classList.remove('show'); overlay.classList.remove('show'); }
+  document.getElementById('openCart').onclick = openDrawer;
+  document.getElementById('closeCart').onclick = closeDrawer;
+  overlay.onclick = () => { closeDrawer(); closeCheckout(); };
+
+  let payMethod = 'Cash on Delivery';
+  function openCheckout(){
+    closeDrawer();
+    const items = cartItems();
+    const subtotal = items.reduce((s,i)=>s+i.price*i.qty,0);
+    const delivery = subtotal >= FREE_ABOVE ? 0 : DELIVERY;
+    document.getElementById('checkoutCard').innerHTML = `
+      <h3>Checkout</h3>
+      <p class="sub">${items.length} item(s) · Total <b>${fmt(subtotal+delivery)}</b> (delivery ${delivery===0?'free':fmt(delivery)})</p>
+      <form id="checkoutForm">
+        <label for="fName">Full name</label>
+        <input id="fName" required placeholder="Your name" autocomplete="name">
+        <label for="fPhone">Phone / WhatsApp</label>
+        <input id="fPhone" required placeholder="03xx-xxxxxxx" autocomplete="tel">
+        <label for="fCity">City</label>
+        <input id="fCity" required placeholder="Your city">
+        <label for="fAddress">Complete address</label>
+        <textarea id="fAddress" required rows="2" placeholder="House, street, area"></textarea>
+        <label>Payment method</label>
+        <div class="pay-options">
+          <div class="pay active" data-pay="Cash on Delivery">💵 Cash on Delivery</div>
+          <div class="pay" data-pay="Bank Transfer">🏦 Bank Transfer</div>
+        </div>
+        <button class="btn" type="submit" style="width:100%;margin-top:22px">Place Order · ${fmt(subtotal+delivery)}</button>
+        <button class="btn secondary" type="button" id="cancelCheckout" style="width:100%;margin-top:10px">Cancel</button>
+      </form>`;
+    document.getElementById('checkoutModal').classList.add('show');
+    overlay.classList.add('show');
+    document.querySelectorAll('.pay').forEach(el => el.onclick = () => {
+      document.querySelectorAll('.pay').forEach(x=>x.classList.remove('active'));
+      el.classList.add('active'); payMethod = el.dataset.pay;
+    });
+    document.getElementById('cancelCheckout').onclick = closeCheckout;
+    document.getElementById('checkoutForm').onsubmit = e => {
+      e.preventDefault();
+      placeOrder({
+        name: document.getElementById('fName').value.trim(),
+        phone: document.getElementById('fPhone').value.trim(),
+        city: document.getElementById('fCity').value.trim(),
+        address: document.getElementById('fAddress').value.trim()
+      }, items, subtotal + delivery);
+    };
+  }
+  function closeCheckout(){
+    document.getElementById('checkoutModal').classList.remove('show');
+    overlay.classList.remove('show');
+  }
+  function placeOrder(customer, items, total){
+    const order = {
+      id: 'NOVA-' + Date.now().toString().slice(-6),
+      date: new Date().toLocaleString('en-PK'),
+      customer, items: items.map(i=>({name:i.name, qty:i.qty, price:i.price})),
+      total, payment: payMethod, status: 'Confirmed'
+    };
+    orders.unshift(order);
+    localStorage.setItem('novaOrders', JSON.stringify(orders));
+    cart = {}; saveCart(); renderCart(); renderOrders();
+    document.getElementById('checkoutCard').innerHTML = `
+      <div class="success">
+        <div class="big">🎉</div>
+        <h3>Order confirmed!</h3>
+        <p class="sub">Thank you, ${customer.name}. Your order will be delivered to ${customer.city}. Payment: ${payMethod}.</p>
+        <div class="order-id">Order ID: ${order.id}</div>
+        <p class="sub">Total: <b>${fmt(total)}</b></p>
+        <button class="btn" id="doneBtn" style="width:100%">Done</button>
+      </div>`;
+    document.getElementById('doneBtn').onclick = () => {
+      closeCheckout();
+      document.getElementById('orders').scrollIntoView({behavior:'smooth'});
+    };
+  }
+  function renderOrders(){
+    const el = document.getElementById('ordersList');
+    if(!orders.length){
+      el.innerHTML = '<article class="card"><h3>No orders yet</h3><p>Your placed orders will appear here.</p></article>';
+      return;
+    }
+    el.innerHTML = orders.map(o => `
+      <article class="card">
+        <h3>${o.id}</h3>
+        <p>${o.date}<br>${o.items.map(i=>`${i.name} × ${i.qty}`).join('<br>')}</p>
+        <p style="margin-top:10px"><b style="color:var(--gold2)">${fmt(o.total)}</b> · ${o.payment}<br>Status: <span style="color:var(--good);font-weight:700">${o.status}</span></p>
+      </article>`).join('');
+  }
+
   let toastTimer;
-  document.querySelectorAll('.add').forEach(btn => {
-    btn.addEventListener('click', () => {
-      count++;
-      cartCount.textContent = count;
-      toast.classList.add('show');
-      clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => toast.classList.remove('show'), 1600);
-    });
+  function showToast(msg){
+    const t = document.getElementById('toast');
+    t.textContent = msg; t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(()=>t.classList.remove('show'), 1600);
+  }
+  document.querySelectorAll('.filter').forEach(btn => btn.onclick = () => {
+    document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active'); activeFilter = btn.dataset.filter; renderProducts();
   });
-  document.querySelectorAll('.filter').forEach(btn => {
-    btn.addEventListener('click', () => {
-      document.querySelectorAll('.filter').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-      const f = btn.dataset.filter;
-      document.querySelectorAll('.product').forEach(p => {
-        p.style.display = (f === 'all' || p.dataset.cat === f) ? '' : 'none';
-      });
-    });
-  });
+  document.getElementById('search').addEventListener('input', renderProducts);
+  document.getElementById('sort').addEventListener('change', renderProducts);
+
+  renderProducts(); renderCart(); renderOrders();
 </script>
 </body>
 </html>
