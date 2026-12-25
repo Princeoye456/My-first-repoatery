@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nova Store — Shop Smart, Live Better</title>
+<meta name="description" content="Demo online store website by Shadow: Nova Store — quality products, fair prices, cash on delivery across Pakistan.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛍️</text></svg>">
+<style>
+  :root{--bg:#f8fafc;--panel:#fff;--ink:#0f172a;--muted:#64748b;--accent:#6d28d9;--accent2:#7c3aed;--line:#e2e8f0;--good:#059669}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,Arial,Helvetica,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+  header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);
+    padding:16px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+  .logo{font-size:24px;font-weight:800;text-decoration:none;color:var(--ink)}
+  .logo span{color:var(--accent)}
+  nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:15px}
+  nav a:hover{color:var(--accent)}
+  .cart{background:var(--accent);color:#fff!important;padding:9px 16px;border-radius:999px;font-weight:700}
+  .hero{padding:86px 8% 66px;text-align:center;background:linear-gradient(180deg,#ede9fe,var(--bg))}
+  .badge{display:inline-block;padding:6px 14px;border:1px solid var(--accent);color:var(--accent);
+    border-radius:999px;font-size:13px;letter-spacing:1px;text-transform:uppercase;font-weight:700}
+  h1{font-size:clamp(38px,7vw,58px);line-height:1.12;margin:22px auto 14px;max-width:800px}
+  h1 span{color:var(--accent)}
+  .tagline{max-width:640px;margin:0 auto;color:var(--muted);font-size:18px}
+  .actions{margin-top:30px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;padding:13px 28px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;border-radius:10px;border:none;cursor:pointer;font-size:15px}
+  .btn:hover{background:var(--accent2)}
+  .btn.secondary{background:#fff;color:var(--ink);border:1px solid var(--line)}
+  .perks{margin-top:34px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;color:var(--muted);font-size:14px}
+  .perks span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px}
+  section{padding:60px 8%;max-width:1120px;margin:0 auto}
+  .kicker{color:var(--accent);text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:700}
+  h2{font-size:32px;margin:8px 0 14px}
+  .lead{color:var(--muted);max-width:720px;margin-bottom:26px}
+  .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+  .filter{padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:600;font-size:14px}
+  .filter.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+  .product{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+  .thumb{font-size:56px;text-align:center;background:#f5f3ff;border-radius:14px;padding:26px 0;margin-bottom:16px}
+  .cat{color:var(--accent);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px}
+  .product h3{margin:6px 0 8px;font-size:18px}
+  .product p{color:var(--muted);font-size:14px;flex:1}
+  .price-row{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
+  .price{font-weight:800;font-size:18px}
+  .old{color:var(--muted);text-decoration:line-through;font-size:14px;margin-left:6px}
+  .add{padding:9px 16px;border:none;border-radius:8px;background:var(--accent);color:#fff;font-weight:700;cursor:pointer}
+  .add:hover{background:var(--accent2)}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px}
+  .card h3{margin-bottom:8px}
+  .card p{color:var(--muted);font-size:15px}
+  .cta{background:var(--ink);color:#f8fafc;border-radius:20px;padding:44px;text-align:center}
+  .cta p{color:#cbd5e1;max-width:600px;margin:0 auto}
+  footer{text-align:center;padding:28px;color:var(--muted);border-top:1px solid var(--line);font-size:14px}
+  footer a{color:var(--accent)}
+  .toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--ink);color:#fff;
+    padding:13px 22px;border-radius:999px;font-weight:600;transition:transform .3s;z-index:20}
+  .toast.show{transform:translateX(-50%) translateY(0)}
+  @media(max-width:640px){header{padding:14px 5%}nav a{margin-left:12px;font-size:13px}.hero{padding:64px 5% 52px}section{padding:48px 5%}.cta{padding:32px 22px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#top">Nova<span>Store</span></a>
+  <nav aria-label="Main navigation">
+    <a href="#shop">Shop</a><a href="#why">Why Us</a><a href="#support">Support</a>
+    <a class="cart" href="#shop" aria-label="Cart">🛒 Cart (<span id="cartCount">0</span>)</a>
+  </nav>
+</header>
+<main id="top">
+  <div class="hero">
+    <div class="badge">Cash on delivery · Pakistan wide</div>
+    <h1>Shop smart. <span>Live better.</span></h1>
+    <p class="tagline">Quality everyday products at fair prices — delivered to your door, with cash on delivery and easy returns.</p>
+    <div class="actions">
+      <a class="btn" href="#shop">Shop Now</a>
+      <a class="btn secondary" href="#why">Why Nova Store?</a>
+    </div>
+    <div class="perks">
+      <span>🚚 Fast delivery</span><span>💵 Cash on delivery</span><span>↩️ Easy 7-day returns</span><span>✅ Quality checked</span>
+    </div>
+  </div>
+
+  <section id="shop">
+    <p class="kicker">Shop</p>
+    <h2>Featured products</h2>
+    <p class="lead">Demo products and prices shown for design purposes. Use the filters and try adding items to the cart.</p>
+    <div class="filters" role="group" aria-label="Product filters">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="tech">Tech</button>
+      <button class="filter" data-filter="home">Home</button>
+      <button class="filter" data-filter="fitness">Fitness</button>
+    </div>
+    <div class="grid" id="products">
+      <article class="product" data-cat="tech"><div class="thumb">🎧</div><span class="cat">Tech</span><h3>Wireless Headphones</h3><p>Clear sound, comfortable fit, long battery for music and calls.</p><div class="price-row"><span><span class="price">Rs. 3,499</span><span class="old">Rs. 4,999</span></span><button class="add">Add</button></div></article>
+      <article class="product" data-cat="tech"><div class="thumb">⌚</div><span class="cat">Tech</span><h3>Smart Watch</h3><p>Track steps, sleep and notifications from your wrist.</p><div class="price-row"><span><span class="price">Rs. 4,999</span><span class="old">Rs. 6,499</span></span><button class="add">Add</button></div></article>
+      <article class="product" data-cat="home"><div class="thumb">💡</div><span class="cat">Home</span><h3>LED Desk Lamp</h3><p>Soft, adjustable light for study and work — easy on the eyes.</p><div class="price-row"><span><span class="price">Rs. 1,899</span><span class="old">Rs. 2,499</span></span><button class="add">Add</button></div></article>
+      <article class="product" data-cat="home"><div class="thumb">🧴</div><span class="cat">Home</span><h3>Steel Water Bottle</h3><p>Keeps water cold for hours. Strong, leak-proof, 1 litre.</p><div class="price-row"><span><span class="price">Rs. 1,299</span><span class="old">Rs. 1,799</span></span><button class="add">Add</button></div></article>
+      <article class="product" data-cat="fitness"><div class="thumb">🏋️</div><span class="cat">Fitness</span><h3>Adjustable Dumbbell</h3><p>One dumbbell, many weights. Perfect for home workouts.</p><div class="price-row"><span><span class="price">Rs. 5,999</span><span class="old">Rs. 7,999</span></span><button class="add">Add</button></div></article>
+      <article class="product" data-cat="fitness"><div class="thumb">🧘</div><span class="cat">Fitness</span><h3>Yoga Mat</h3><p>Thick, non-slip mat for yoga, stretching and exercise.</p><div class="price-row"><span><span class="price">Rs. 1,599</span><span class="old">Rs. 2,199</span></span><button class="add">Add</button></div></article>
+    </div>
+  </section>
+
+  <section id="why">
+    <p class="kicker">Why Us</p>
+    <h2>Shopping without worry</h2>
+    <div class="cards">
+      <article class="card"><h3>🚚 Fast Delivery</h3><p>Orders packed carefully and delivered across Pakistan.</p></article>
+      <article class="card"><h3>💵 Cash on Delivery</h3><p>Pay only when your order reaches your door.</p></article>
+      <article class="card"><h3>↩️ Easy Returns</h3><p>Changed your mind? Return within 7 days, no questions asked.</p></article>
+      <article class="card"><h3>✅ Quality Checked</h3><p>Every product is checked before it is packed and sent.</p></article>
+    </div>
+  </section>
+
+  <section id="support">
+    <div class="cta">
+      <p class="kicker" style="color:#c4b5fd">Support</p>
+      <h2>Questions about an order?</h2>
+      <p>Our support team replies quickly on WhatsApp and email, 7 days a week.</p>
+      <div class="actions"><a class="btn" href="#shop">Continue Shopping</a></div>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Nova Store · Demo online store designed by <a href="../">Shadow</a></footer>
+<div class="toast" id="toast" role="status">Added to cart ✓</div>
+<script>
+  let count = 0;
+  const cartCount = document.getElementById('cartCount');
+  const toast = document.getElementById('toast');
+  let toastTimer;
+  document.querySelectorAll('.add').forEach(btn => {
+    btn.addEventListener('click', () => {
+      count++;
+      cartCount.textContent = count;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 1600);
+    });
+  });
+  document.querySelectorAll('.filter').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      document.querySelectorAll('.product').forEach(p => {
+        p.style.display = (f === 'all' || p.dataset.cat === f) ? '' : 'none';
+      });
+    });
+  });
+</script>
+</body>
+</html>
