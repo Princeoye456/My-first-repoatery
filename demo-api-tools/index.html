@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live API Tools — Weather & Currency | Shadow Demo</title>
+<meta name="description" content="Live weather and currency converter demo using free public APIs. Built by Shadow.">
+<style>
+:root{--bg:#0b0f19;--card:#111827;--gold:#f59e0b;--gold2:#fbbf24;--text:#e8ecf4;--muted:#94a3b8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;min-height:100vh}
+header{padding:28px 20px;text-align:center}
+header h1{font-size:2rem}header h1 span{color:var(--gold)}
+header p{color:var(--muted);margin-top:8px}
+.badge{display:inline-block;background:var(--gold);color:#111827;font-weight:700;border-radius:999px;padding:4px 14px;font-size:.8rem;margin-bottom:12px}
+main{max-width:960px;margin:0 auto;padding:0 16px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid #1f2937;border-radius:16px;padding:24px}
+.card h2{color:var(--gold2);margin-bottom:16px;font-size:1.25rem}
+label{display:block;color:var(--muted);font-size:.85rem;margin:12px 0 6px}
+select,input{width:100%;padding:12px;border-radius:10px;border:1px solid #374151;background:#0b0f19;color:var(--text);font-size:1rem}
+button{width:100%;margin-top:16px;padding:13px;border:0;border-radius:10px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#111827;font-weight:800;font-size:1rem;cursor:pointer}
+.result{margin-top:18px;background:#0b0f19;border:1px dashed #374151;border-radius:12px;padding:16px;min-height:84px;line-height:1.6}
+.big{font-size:2rem;font-weight:800;color:var(--gold2)}
+footer{text-align:center;color:var(--muted);padding:24px;font-size:.9rem}
+footer a{color:var(--gold)}
+</style>
+</head>
+<body>
+<header>
+<div class="badge">LIVE DEMO</div>
+<h1>Live <span>API Tools</span></h1>
+<p>Real data from free public APIs — weather and currency, updated live.</p>
+</header>
+<main>
+<section class="card">
+<h2>🌦️ Live Weather</h2>
+<label for="city">City</label>
+<select id="city">
+<option value="24.8607,67.0011">Karachi</option>
+<option value="31.5204,74.3587">Lahore</option>
+<option value="33.7294,73.0931">Islamabad</option>
+<option value="25.2048,55.2708">Dubai</option>
+<option value="51.5074,-0.1278">London</option>
+<option value="40.7128,-74.0060">New York</option>
+</select>
+<button id="weatherBtn">Check Weather</button>
+<div class="result" id="weatherResult">City select karo aur button dabao.</div>
+</section>
+<section class="card">
+<h2>💱 Currency Converter</h2>
+<label for="amount">Amount</label>
+<input id="amount" type="number" value="100" min="0">
+<label for="from">From</label>
+<select id="from"><option>USD</option><option>PKR</option><option>EUR</option><option>GBP</option><option>AED</option></select>
+<label for="to">To</label>
+<select id="to"><option>PKR</option><option>USD</option><option>EUR</option><option>GBP</option><option>AED</option></select>
+<button id="fxBtn">Convert</button>
+<div class="result" id="fxResult">Amount likho aur Convert dabao.</div>
+</section>
+</main>
+<footer>Built by <a href="../">Shadow</a> · Data: Open-Meteo &amp; Frankfurter (free public APIs)</footer>
+<script>
+const $=id=>document.getElementById(id);
+$('weatherBtn').onclick=async()=>{
+  const[lat,lon]=$('city').value.split(',');
+  const name=$('city').selectedOptions[0].text;
+  $('weatherResult').textContent='Loading...';
+  try{
+    const r=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,relative_humidity_2m,wind_speed_10m`);
+    const d=await r.json();
+    $('weatherResult').innerHTML=`<div class="big">${d.current.temperature_2m}°C</div>${name} · Humidity ${d.current.relative_humidity_2m}% · Wind ${d.current.wind_speed_10m} km/h`;
+  }catch(e){$('weatherResult').textContent='Data load nahi hua, dobara try karo.'}
+};
+$('fxBtn').onclick=async()=>{
+  const amt=parseFloat($('amount').value)||0,from=$('from').value,to=$('to').value;
+  $('fxResult').textContent='Loading...';
+  try{
+    const r=await fetch(`https://api.frankfurter.dev/v1/latest?amount=${amt}&from=${from}&to=${to}`);
+    const d=await r.json();
+    $('fxResult').innerHTML=`<div class="big">${d.rates[to].toLocaleString()} ${to}</div>${amt} ${from} · Rate date: ${d.date}`;
+  }catch(e){$('fxResult').textContent='Data load nahi hua, dobara try karo.'}
+};
+</script>
+</body>
+</html>
