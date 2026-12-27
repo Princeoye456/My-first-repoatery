@@ -8,6 +8,16 @@
 <meta property="og:title" content="Shadow — Website Designer & Developer">
 <meta property="og:description" content="Premium websites for small businesses. Starting Rs. 9,999. Pakistan & international clients.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://princeoye456.github.io/My-first-repoatery/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Shadow — Website Designer & Developer">
+<meta name="twitter:description" content="Premium websites for small businesses. Starting Rs. 9,999. Pakistan & international clients.">
+<meta name="robots" content="index, follow">
+<meta name="keywords" content="website designer Pakistan, small business website, online store, landing page, portfolio website, Shadow Web Design">
+<link rel="canonical" href="https://princeoye456.github.io/My-first-repoatery/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Shadow Web Design","description":"Premium websites for small businesses in Pakistan and internationally. Starting Rs. 9,999.","url":"https://princeoye456.github.io/My-first-repoatery/","priceRange":"Rs. 9,999 - Rs. 39,999","areaServed":["Pakistan","International"],"sameAs":["https://github.com/Princeoye456"]}
+</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦁</text></svg>">
 <style>
 :root{
@@ -147,6 +157,21 @@ footer .logo{font-size:19px}
 #topBtn{position:fixed;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);
   background:rgba(11,15,25,.9);color:var(--gold2);font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:55}
 #topBtn.show{opacity:1;pointer-events:auto}
+
+.preview{height:150px;border-radius:14px;margin-bottom:18px;position:relative;overflow:hidden;border:1px solid var(--line2);
+  background:linear-gradient(150deg,#1c1608,#0f172a 65%)}
+.preview::before{content:"";position:absolute;top:0;left:0;right:0;height:26px;background:rgba(255,255,255,.05);border-bottom:1px solid var(--line2)}
+.preview::after{content:"● ● ●";position:absolute;top:3px;left:12px;font-size:9px;letter-spacing:3px;color:#64748b}
+.preview .mock{position:absolute;left:16px;right:16px;top:44px}
+.mock .barline{height:12px;border-radius:6px;background:linear-gradient(90deg,var(--gold),var(--gold3));width:62%;margin-bottom:10px}
+.mock .line{height:8px;border-radius:5px;background:#26334d;margin-bottom:8px}
+.mock .line.s{width:45%}.mock .line.m{width:74%}
+.mock .pill{display:inline-block;padding:5px 14px;border-radius:999px;background:var(--gold);color:#111827;font-size:11px;font-weight:900;margin-top:4px}
+.mock .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:4px}
+.mock .grid3 i{display:block;height:42px;border-radius:9px;background:linear-gradient(160deg,#26334d,#16203a);border:1px solid #2b3a58}
+.preview .big-emoji{position:absolute;right:14px;bottom:8px;font-size:42px;opacity:.9}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.addon-price{color:var(--gold2);font-weight:800;font-size:14px;margin-top:12px}
 @media(max-width:820px){.profile{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){
   header{padding:14px 5%}nav a{padding:6px 8px;font-size:13px}
@@ -169,6 +194,7 @@ footer .logo{font-size:19px}
     <a href="#skills">Skills</a>
     <a href="#pricing">Pricing</a>
     <a href="#process">Process</a>
+    <a href="#industries">Industries</a>
     <a href="#faq">FAQ</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -211,10 +237,10 @@ footer .logo{font-size:19px}
       <article class="card"><div class="icon">💼</div><h3>Portfolio Websites</h3>
         <p>Show your work, skills and story in one professional place.</p>
         <ul><li>About &amp; services</li><li>Project gallery</li><li>Contact section</li></ul></article>
-      <article class="card"><div class="icon">🧰</div><h3>Tools &amp; Dashboards</h3>
+      <article class="card"><div class="preview" aria-hidden="true"><div class="mock"><div class="barline"></div><div class="line m"></div><div class="line s"></div><span class="pill">Multi Tools</span></div><span class="big-emoji">🧰</span></div><h3>Tools &amp; Dashboards</h3>
         <p>Useful web tools and admin dashboards for your business.</p>
         <ul><li>Calculators &amp; converters</li><li>PDF &amp; image tools</li><li>Clients, orders &amp; invoices</li></ul></article>
-      <article class="card"><div class="icon">🦁</div><h3>Custom Websites</h3>
+      <article class="card"><div class="preview" aria-hidden="true"><div class="mock"><div class="barline"></div><div class="line m"></div><div class="line s"></div><span class="pill">Shadow</span></div><span class="big-emoji">🦁</span></div><h3>Custom Websites</h3>
         <p>Have a different idea? We plan it together and build it step by step.</p>
         <ul><li>Custom sections &amp; features</li><li>Your brand colours</li><li>Premium dark / light design</li></ul></article>
     </div>
@@ -233,28 +259,28 @@ footer .logo{font-size:19px}
     </div>
     <div class="cards" id="projects">
       <article class="card project" data-cat="business">
-        <div class="icon">🥐</div><h3>Fresh Bite Bakery</h3>
+        <div class="preview" aria-hidden="true"><div class="mock"><div class="barline"></div><div class="line m"></div><div class="line s"></div><span class="pill">Fresh Bite</span></div><span class="big-emoji">🥐</span></div><h3>Fresh Bite Bakery</h3>
         <p>Small business demo — menu categories, prices, opening hours and a WhatsApp order section for a local bakery.</p>
         <div class="tags"><span class="tag">Small Business</span><span class="tag">Menu</span><span class="tag">WhatsApp Orders</span></div>
         <span class="status">● LIVE DEMO</span><br>
         <a class="demo-link" href="demo-small-business/">View demo →</a>
       </article>
       <article class="card project" data-cat="store">
-        <div class="icon">🛍️</div><h3>Nova Store Premium</h3>
+        <div class="preview" aria-hidden="true"><div class="mock"><div class="barline"></div><div class="line m"></div><div class="line s"></div><span class="pill">Nova Store</span></div><span class="big-emoji">🛍️</span></div><h3>Nova Store Premium</h3>
         <p>Online store demo — product search, filters, sorting, cart drawer, checkout with cash on delivery and order tracking view.</p>
         <div class="tags"><span class="tag">Online Store</span><span class="tag">Cart &amp; Checkout</span><span class="tag">COD</span></div>
         <span class="status">● LIVE DEMO</span><br>
         <a class="demo-link" href="demo-online-store/">View demo →</a>
       </article>
       <article class="card project" data-cat="landing">
-        <div class="icon">🎓</div><h3>SpeakEasy Landing Page</h3>
+        <div class="preview" aria-hidden="true"><div class="mock"><div class="barline"></div><div class="line m"></div><div class="line s"></div><span class="pill">SpeakEasy</span></div><span class="big-emoji">🎓</span></div><h3>SpeakEasy Landing Page</h3>
         <p>Course landing page demo — pricing plans, FAQ and a signup form, designed to convert visitors into students.</p>
         <div class="tags"><span class="tag">Landing Page</span><span class="tag">Pricing</span><span class="tag">Signup Form</span></div>
         <span class="status">● LIVE DEMO</span><br>
         <a class="demo-link" href="demo-landing-page/">View demo →</a>
       </article>
       <article class="card project" data-cat="tools">
-        <div class="icon">🌦️</div><h3>Live API Tools</h3>
+        <div class="preview" aria-hidden="true"><div class="mock"><div class="barline"></div><div class="line m"></div><div class="line s"></div><span class="pill">Live Tools</span></div><span class="big-emoji">🌦️</span></div><h3>Live API Tools</h3>
         <p>Live weather for any city and a real-time currency converter, powered by free public APIs.</p>
         <div class="tags"><span class="tag">Live Weather</span><span class="tag">Currency</span><span class="tag">APIs</span></div>
         <span class="status">● LIVE DEMO</span><br>
@@ -365,6 +391,49 @@ footer .logo{font-size:19px}
         <article class="card"><div class="icon">🤝</div><h3>First clients welcome</h3><p>No fake reviews here. I am taking my first clients now with starter pricing — your project gets my full focus, and your honest review will be the first one featured.</p></article>
         <article class="card"><div class="icon">🌍</div><h3>Local &amp; international</h3><p>Pakistan packages in PKR, international packages in USD on request. English communication handled clearly.</p></article>
       </div>
+    </div>
+  </section>
+
+
+  <section id="why" class="reveal">
+    <p class="kicker">Why Choose Shadow</p>
+    <h2>Why businesses choose me</h2>
+    <p class="lead">No agency confusion, no fake promises — direct baat, demo pehle, aur kaam approval ke saath.</p>
+    <div class="why">
+      <article class="card"><div class="icon">👀</div><h3>Demo First</h3><p>Pehle demo dekho, phir decide karo. Pasand na aye to koi pressure nahi.</p></article>
+      <article class="card"><div class="icon">💰</div><h3>Honest Starter Pricing</h3><p>Rs. 9,999 se shuru, saaf packages. Chhupa kharcha nahi — domain/hosting aap ke naam par.</p></article>
+      <article class="card"><div class="icon">📱</div><h3>Mobile-Perfect</h3><p>Customers phone par hain, is liye har website phone-first design aur test hoti hai.</p></article>
+      <article class="card"><div class="icon">💬</div><h3>Simple Language</h3><p>Urdu ya English — saaf updates, har step par approval, kuch bhi live aap ki marzi ke baghair nahi.</p></article>
+      <article class="card"><div class="icon">⚡</div><h3>Fast &amp; Premium</h3><p>Dark premium look, smooth animations aur fast loading — business trusted lagta hai.</p></article>
+      <article class="card"><div class="icon">🤝</div><h3>50% Advance Only</h3><p>Aadha pehle, aadha website ready hone par. Dono taraf ka bharosa barabar.</p></article>
+    </div>
+  </section>
+
+  <section id="industries" class="reveal">
+    <p class="kicker">Industries</p>
+    <h2>Businesses I build for</h2>
+    <p class="lead">Har business ke liye usi ke kaam ki website — menu, booking, store ya portfolio.</p>
+    <div class="cards">
+      <article class="card"><div class="icon">🍽️</div><h3>Restaurants &amp; Cafes</h3><p>Online menu, location, timings aur WhatsApp order/booking buttons.</p><div class="tags"><span class="tag">Menu</span><span class="tag">Booking</span><span class="tag">WhatsApp</span></div></article>
+      <article class="card"><div class="icon">🥐</div><h3>Bakeries &amp; Home Bakers</h3><p>Cakes aur items ki gallery, prices aur WhatsApp par order — Fresh Bite demo jaisa.</p><div class="tags"><span class="tag">Gallery</span><span class="tag">Prices</span><span class="tag">Orders</span></div></article>
+      <article class="card"><div class="icon">🛒</div><h3>Online Stores &amp; Shops</h3><p>Products, cart, checkout aur cash on delivery — Nova Store demo jaisa.</p><div class="tags"><span class="tag">Store</span><span class="tag">Cart</span><span class="tag">COD</span></div></article>
+      <article class="card"><div class="icon">🏥</div><h3>Clinics &amp; Dentists</h3><p>Services, doctor profile, timings aur appointment booking section.</p><div class="tags"><span class="tag">Services</span><span class="tag">Appointment</span><span class="tag">Trust</span></div></article>
+      <article class="card"><div class="icon">💇</div><h3>Salons &amp; Gyms</h3><p>Services, price list, offers aur booking — style ke saath premium look.</p><div class="tags"><span class="tag">Price List</span><span class="tag">Offers</span><span class="tag">Booking</span></div></article>
+      <article class="card"><div class="icon">🎓</div><h3>Coaches &amp; Courses</h3><p>Landing page, pricing plans, FAQ aur signup form — SpeakEasy demo jaisa.</p><div class="tags"><span class="tag">Landing</span><span class="tag">Pricing</span><span class="tag">Signup</span></div></article>
+    </div>
+  </section>
+
+  <section id="addons" class="reveal">
+    <p class="kicker">Add-Ons</p>
+    <h2>Extra features for your website</h2>
+    <p class="lead">Package ke saath ye features bhi add kar sakte hain — price kaam dekh kar quote hogi, pehle bata kar.</p>
+    <div class="cards">
+      <article class="card"><div class="icon">🔍</div><h3>SEO Setup</h3><p>Google par nazar aane ke liye titles, description aur basic search setup.</p><p class="addon-price">Add-on · Quote on request</p></article>
+      <article class="card"><div class="icon">🤖</div><h3>AI Chatbot</h3><p>Website par chatbot jo customers ke aam sawalon ka jawab de — timings, prices, location.</p><p class="addon-price">Add-on · Quote on request</p></article>
+      <article class="card"><div class="icon">💬</div><h3>WhatsApp Automation</h3><p>Order ya enquiry seedha WhatsApp par, ready-made message ke saath — ek tap mein.</p><p class="addon-price">Add-on · Quote on request</p></article>
+      <article class="card"><div class="icon">🛠️</div><h3>Maintenance</h3><p>Monthly updates — naye items, prices, photos aur chhoti changes ki dekh bhaal.</p><p class="addon-price">Monthly · Quote on request</p></article>
+      <article class="card"><div class="icon">🧰</div><h3>Custom Tools</h3><p>Calculator, booking form, invoice ya PDF tools — Multi Tools jaisi features aap ki website mein.</p><p class="addon-price">Add-on · Quote on request</p></article>
+      <article class="card"><div class="icon">🎨</div><h3>Logo &amp; Branding</h3><p>Dark premium logo, colours aur social media cover — poori pehchan ek style mein.</p><p class="addon-price">Add-on · Quote on request</p></article>
     </div>
   </section>
 
