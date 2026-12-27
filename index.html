@@ -4,232 +4,479 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Shadow — Website Designer & Developer</title>
-<meta name="description" content="Shadow builds fast, mobile-friendly, professional websites for clients in Pakistan and internationally — portfolio websites, landing pages and small business websites.">
+<meta name="description" content="Shadow builds premium, fast, mobile-friendly websites for Pakistan and international clients. Portfolio, landing pages, online stores, small business websites and multi-tools. Starting Rs. 9,999.">
 <meta property="og:title" content="Shadow — Website Designer & Developer">
-<meta property="og:description" content="Professional websites for Pakistan and international clients. Portfolio, landing page and small business websites.">
+<meta property="og:description" content="Premium websites for small businesses. Starting Rs. 9,999. Pakistan & international clients.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦁</text></svg>">
 <style>
-  :root{
-    --bg:#0b0f19; --panel:#111827; --panel2:#0f172a; --line:#1e293b;
-    --text:#e8ecf4; --muted:#94a3b8; --accent:#f59e0b; --accent2:#fbbf24;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{font-family:Inter,Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
-  a{color:inherit}
-  header{position:sticky;top:0;z-index:10;background:rgba(11,15,25,.92);backdrop-filter:blur(8px);
-    padding:18px 8%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
-  .logo{font-size:24px;font-weight:800;letter-spacing:2px;text-decoration:none}
-  .logo span{color:var(--accent)}
-  nav a{color:#cbd5e1;text-decoration:none;margin-left:24px;font-size:15px}
-  nav a:hover,nav a:focus{color:var(--accent2)}
-  .hero{padding:96px 8% 76px;text-align:center;background:radial-gradient(circle at top,#1e293b 0%,var(--bg) 62%)}
-  .badge{display:inline-block;padding:6px 14px;border:1px solid var(--accent);color:var(--accent2);
-    border-radius:999px;font-size:13px;letter-spacing:1px;text-transform:uppercase}
-  h1{font-size:clamp(38px,7vw,60px);line-height:1.12;margin:22px auto 14px;max-width:820px}
-  h1 span{color:var(--accent)}
-  .tagline{max-width:680px;margin:0 auto;color:var(--muted);font-size:18px}
-  .actions{margin-top:32px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-  .btn{display:inline-block;padding:13px 28px;background:var(--accent);color:#111827;font-weight:700;
-    text-decoration:none;border-radius:10px}
-  .btn:hover{background:var(--accent2)}
-  .btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}
-  .btn.secondary:hover{border-color:var(--accent);color:var(--accent2)}
-  .trust{margin-top:26px;color:#64748b;font-size:14px}
-  section{padding:64px 8%;max-width:1120px;margin:0 auto}
-  .kicker{color:var(--accent2);text-transform:uppercase;letter-spacing:2px;font-size:13px;font-weight:700}
-  h2{font-size:32px;margin:8px 0 14px}
-  .lead{color:var(--muted);max-width:760px;margin-bottom:30px}
-  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:26px}
-  .card:hover{border-color:#334155}
-  .icon{font-size:28px;margin-bottom:12px}
-  .card h3{margin-bottom:10px;color:var(--accent2);font-size:19px}
-  .card p,.card li{color:var(--muted);font-size:15px}
-  .card ul{padding-left:18px}
-  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;counter-reset:step}
-  .step{background:var(--panel2);border:1px solid var(--line);border-radius:16px;padding:24px}
-  .step::before{counter-increment:step;content:counter(step);display:inline-flex;width:34px;height:34px;
-    align-items:center;justify-content:center;border-radius:50%;background:var(--accent);color:#111827;
-    font-weight:800;margin-bottom:14px}
-  .step h3{margin-bottom:8px}
-  .step p{color:var(--muted);font-size:15px}
-  .status{display:inline-block;margin-top:14px;padding:4px 10px;border-radius:999px;background:#1e293b;
-    color:var(--accent2);font-size:12px;font-weight:700;letter-spacing:.5px}
-  .cta{background:linear-gradient(135deg,#111827,#1e293b);border:1px solid var(--line);border-radius:20px;
-    padding:44px;text-align:center}
-  .cta p{color:var(--muted);max-width:620px;margin:0 auto}
-  footer{text-align:center;padding:28px;color:#64748b;border-top:1px solid var(--line);font-size:14px}
-  @media(max-width:640px){
-    header{padding:16px 5%} nav a{margin-left:14px;font-size:14px}
-    .hero{padding:70px 5% 56px} section{padding:52px 5%}
-    .cta{padding:32px 22px}
-  }
+:root{
+  --bg:#07090f;--bg2:#0b0f19;--panel:rgba(17,24,39,.72);--panel2:#0f172a;
+  --line:rgba(245,158,11,.16);--line2:#1e293b;
+  --text:#eef2f8;--muted:#9aa7bd;--gold:#f59e0b;--gold2:#fbbf24;--gold3:#fde68a;
+  --green:#22c55e;--radius:20px;
+  --shadow:0 24px 60px rgba(0,0,0,.5);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:Inter,system-ui,Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
+a{color:inherit}
+::selection{background:var(--gold);color:#111827}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold3));z-index:60}
+.orb{position:fixed;border-radius:50%;filter:blur(90px);opacity:.35;pointer-events:none;z-index:0}
+.orb.a{width:420px;height:420px;background:#b45309;top:-160px;right:-120px;animation:float 11s ease-in-out infinite}
+.orb.b{width:340px;height:340px;background:#1d4ed8;bottom:-140px;left:-120px;opacity:.18;animation:float 13s ease-in-out infinite reverse}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(36px)}}
+header{position:sticky;top:0;z-index:50;background:rgba(7,9,15,.82);backdrop-filter:blur(14px);
+  padding:16px 6%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line2)}
+.logo{font-size:23px;font-weight:900;letter-spacing:2.5px;text-decoration:none}
+.logo span{color:var(--gold)}
+nav{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+nav a{color:#cbd5e1;text-decoration:none;padding:7px 12px;border-radius:999px;font-size:14.5px;transition:.25s}
+nav a:hover{background:rgba(245,158,11,.12);color:var(--gold2)}
+main{position:relative;z-index:1}
+.hero{padding:92px 6% 70px;text-align:center;max-width:1080px;margin:0 auto}
+.avatar{width:96px;height:96px;margin:0 auto 22px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-size:52px;background:radial-gradient(circle at 35% 30%,#2a2113,#111827 70%);
+  border:2px solid var(--gold);box-shadow:0 0 0 8px rgba(245,158,11,.08),0 18px 44px rgba(245,158,11,.22);
+  animation:float 6s ease-in-out infinite}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border:1px solid var(--gold);color:var(--gold2);
+  border-radius:999px;font-size:12.5px;letter-spacing:1.4px;text-transform:uppercase;font-weight:700;background:rgba(245,158,11,.07)}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 1.8s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.55)}70%{box-shadow:0 0 0 9px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+h1{font-size:clamp(38px,7.2vw,66px);line-height:1.08;margin:24px auto 16px;max-width:860px;font-weight:900;letter-spacing:-.5px}
+h1 .grad{background:linear-gradient(92deg,var(--gold),var(--gold3),var(--gold));background-size:200% 100%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite}
+@keyframes shine{to{background-position:200% 0}}
+.typed-line{font-size:clamp(17px,2.6vw,21px);color:var(--gold2);font-weight:700;min-height:32px}
+.typed-line::after{content:"▌";animation:blink 1s steps(1) infinite;color:var(--gold)}
+@keyframes blink{50%{opacity:0}}
+.tagline{max-width:700px;margin:14px auto 0;color:var(--muted);font-size:17.5px}
+.actions{margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 30px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#111827;
+  font-weight:800;text-decoration:none;border-radius:12px;transition:.25s;box-shadow:0 12px 30px rgba(245,158,11,.28)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 18px 38px rgba(245,158,11,.4)}
+.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line2);box-shadow:none}
+.btn.secondary:hover{border-color:var(--gold);color:var(--gold2)}
+.btn.wa{background:linear-gradient(135deg,#25d366,#128c7e);color:#fff;box-shadow:0 12px 30px rgba(37,211,102,.3)}
+.stats{margin:48px auto 0;max-width:820px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{background:var(--panel);border:1px solid var(--line2);border-radius:16px;padding:20px 10px;backdrop-filter:blur(8px)}
+.stat b{display:block;font-size:30px;color:var(--gold2);line-height:1.1}
+.stat span{color:var(--muted);font-size:13px}
+.marquee{margin-top:52px;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.marquee-track{display:flex;gap:12px;width:max-content;animation:scroll 26s linear infinite}
+.marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes scroll{to{transform:translateX(-50%)}}
+.chip{padding:9px 18px;border:1px solid var(--line2);border-radius:999px;color:#cbd5e1;background:rgba(15,23,42,.7);font-size:14px;white-space:nowrap}
+.chip b{color:var(--gold2)}
+section{padding:72px 6%;max-width:1160px;margin:0 auto}
+.kicker{color:var(--gold2);text-transform:uppercase;letter-spacing:2.4px;font-size:12.5px;font-weight:800}
+h2{font-size:clamp(28px,4.4vw,38px);margin:8px 0 12px;font-weight:900;letter-spacing:-.4px}
+.lead{color:var(--muted);max-width:780px;margin-bottom:34px;font-size:16.5px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(248px,1fr));gap:20px}
+.card{background:var(--panel);border:1px solid var(--line2);border-radius:var(--radius);padding:28px;
+  backdrop-filter:blur(8px);transition:transform .3s,border-color .3s,box-shadow .3s;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(245,158,11,.13),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover{transform:translateY(-6px);border-color:rgba(245,158,11,.45);box-shadow:var(--shadow)}
+.card:hover::before{opacity:1}
+.icon{width:54px;height:54px;border-radius:15px;display:flex;align-items:center;justify-content:center;font-size:27px;
+  background:rgba(245,158,11,.11);border:1px solid var(--line);margin-bottom:16px}
+.card h3{margin-bottom:9px;color:var(--gold2);font-size:19.5px}
+.card p,.card li{color:var(--muted);font-size:15px}
+.card ul{padding-left:18px;margin-top:8px}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.tag{font-size:12px;padding:4px 11px;border-radius:999px;background:#16203a;color:#aebdd4;border:1px solid #22314f}
+.status{display:inline-block;margin-top:16px;padding:4px 12px;border-radius:999px;background:rgba(34,197,94,.13);
+  color:#4ade80;font-size:11.5px;font-weight:800;letter-spacing:.8px;border:1px solid rgba(34,197,94,.3)}
+.demo-link{display:inline-block;margin-top:14px;color:var(--gold2);font-weight:800;text-decoration:none}
+.demo-link:hover{text-decoration:underline}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.filter{padding:9px 20px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:#cbd5e1;
+  cursor:pointer;font-size:14.5px;font-weight:700;transition:.25s;font-family:inherit}
+.filter:hover{border-color:var(--gold);color:var(--gold2)}
+.filter.active{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#111827;border-color:transparent}
+.project.hide{display:none}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.skill-group{background:var(--panel);border:1px solid var(--line2);border-radius:var(--radius);padding:28px}
+.skill-group h3{color:var(--gold2);margin-bottom:18px;font-size:18px}
+.skill{margin-bottom:16px}
+.skill label{display:flex;justify-content:space-between;font-size:14.5px;color:#dbe4f2;margin-bottom:7px}
+.skill label span{color:var(--muted)}
+.bar{height:8px;border-radius:99px;background:#16203a;overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--gold),var(--gold3));transition:width 1.2s cubic-bezier(.22,1,.36,1)}
+.price-card{text-align:left}
+.price-card.featured{border-color:var(--gold);background:linear-gradient(160deg,rgba(245,158,11,.13),var(--panel) 55%);transform:scale(1.02)}
+.price-card.featured:hover{transform:scale(1.02) translateY(-6px)}
+.pop{position:absolute;top:18px;right:18px;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#111827;
+  font-size:11px;font-weight:900;letter-spacing:.8px;padding:5px 12px;border-radius:999px}
+.price{font-size:36px;font-weight:900;color:#fff;line-height:1.15;margin:6px 0 2px}
+.price small{font-size:14px;color:var(--muted);font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;counter-reset:step}
+.step{background:var(--panel);border:1px solid var(--line2);border-radius:var(--radius);padding:28px;position:relative;transition:.3s}
+.step:hover{transform:translateY(-6px);border-color:rgba(245,158,11,.45)}
+.step::before{counter-increment:step;content:counter(step);display:inline-flex;width:42px;height:42px;
+  align-items:center;justify-content:center;border-radius:50%;font-weight:900;font-size:18px;margin-bottom:16px;
+  background:linear-gradient(135deg,var(--gold2),var(--gold));color:#111827;box-shadow:0 10px 24px rgba(245,158,11,.35)}
+.step h3{margin-bottom:8px;font-size:18px}
+.step p{color:var(--muted);font-size:15px}
+.profile{display:grid;grid-template-columns:300px 1fr;gap:26px;align-items:stretch}
+.id-card{background:linear-gradient(165deg,#1a1409,#0f172a 62%);border:1px solid var(--line);border-radius:24px;
+  padding:34px 26px;text-align:center;box-shadow:var(--shadow)}
+.id-card .avatar{margin-bottom:16px}
+.id-card h3{font-size:24px;letter-spacing:1.5px}
+.id-card .role{color:var(--gold2);font-weight:700;font-size:14.5px;margin:4px 0 18px}
+.id-row{display:flex;justify-content:space-between;padding:10px 2px;border-top:1px solid var(--line2);font-size:14px}
+.id-row span{color:var(--muted)} .id-row b{color:#e8ecf4;text-align:right}
+.faq details{background:var(--panel);border:1px solid var(--line2);border-radius:16px;padding:20px 24px;margin-bottom:13px;transition:.25s}
+.faq details[open]{border-color:rgba(245,158,11,.45)}
+.faq summary{cursor:pointer;font-weight:800;font-size:16.5px;list-style:none;display:flex;justify-content:space-between;gap:14px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--gold2);font-size:22px;line-height:1;transition:.25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq p{color:var(--muted);margin-top:12px;font-size:15px}
+.cta{background:linear-gradient(140deg,rgba(245,158,11,.16),#0f172a 58%);border:1px solid var(--line);
+  border-radius:26px;padding:52px 40px;text-align:center;box-shadow:var(--shadow)}
+.cta p{color:var(--muted);max-width:640px;margin:0 auto}
+.wa-box{margin:30px auto 0;max-width:520px;background:rgba(7,9,15,.55);border:1px solid var(--line2);border-radius:18px;padding:22px;text-align:left}
+.wa-box .msg{background:#12312a;border:1px solid rgba(37,211,102,.3);border-radius:14px 14px 14px 4px;padding:14px 16px;color:#d9f5e3;font-size:15px}
+.wa-box small{display:block;color:var(--muted);margin-top:12px;font-size:13px}
+footer{text-align:center;padding:34px 6%;color:#64748b;border-top:1px solid var(--line2);font-size:14px;position:relative;z-index:1}
+footer .logo{font-size:19px}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:none}
+#topBtn{position:fixed;right:20px;bottom:20px;width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);
+  background:rgba(11,15,25,.9);color:var(--gold2);font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:55}
+#topBtn.show{opacity:1;pointer-events:auto}
+@media(max-width:820px){.profile{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){
+  header{padding:14px 5%}nav a{padding:6px 8px;font-size:13px}
+  .hero{padding:64px 5% 54px}section{padding:54px 5%}
+  .cta{padding:38px 22px}.price-card.featured{transform:none}
+  .btn{padding:13px 22px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
+<div id="progress"></div>
+<div class="orb a"></div><div class="orb b"></div>
+
 <header>
   <a class="logo" href="#top">SHADOW<span>.</span></a>
   <nav aria-label="Main navigation">
     <a href="#services">Services</a>
-    <a href="#work">Work</a>
+    <a href="#work">Projects</a>
+    <a href="#skills">Skills</a>
     <a href="#pricing">Pricing</a>
     <a href="#process">Process</a>
+    <a href="#faq">FAQ</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
 
 <main id="top">
   <div class="hero">
-    <div class="badge">Available for website projects</div>
-    <h1>I build websites that make your business look <span>professional</span></h1>
-    <p class="tagline">Hi, I'm Shadow. I create fast, mobile-friendly websites for clients in Pakistan and internationally — so your customers trust you and contact you with confidence.</p>
+    <div class="avatar" aria-hidden="true">🦁</div>
+    <div class="badge"><i></i> Available for website projects</div>
+    <h1>I build <span class="grad">premium websites</span> that make your business look trusted</h1>
+    <p class="typed-line"><span id="typed"></span></p>
+    <p class="tagline">Hi, I'm Shadow — a website designer &amp; developer working with clients in Pakistan and internationally. Fast, mobile-friendly websites that turn visitors into customers.</p>
     <div class="actions">
-      <a class="btn" href="#contact">Start a Project</a>
+      <a class="btn" href="#contact">Start a Project →</a>
       <a class="btn secondary" href="#work">See My Work</a>
     </div>
-    <p class="trust">Portfolio websites · Landing pages · Small business websites · Custom websites</p>
+    <div class="stats">
+      <div class="stat"><b><span class="count" data-to="5">0</span></b><span>Live demo projects</span></div>
+      <div class="stat"><b><span class="count" data-to="57">0</span>+</b><span>Tools in Multi Tools</span></div>
+      <div class="stat"><b>Rs. 9,999</b><span>Starting package</span></div>
+      <div class="stat"><b>100%</b><span>Mobile-friendly</span></div>
+    </div>
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
   </div>
 
-  <section id="services">
+  <section id="services" class="reveal">
     <p class="kicker">Services</p>
     <h2>What I can build for you</h2>
-    <p class="lead">Every website is designed to be clean, fast and easy to use on mobile — because most of your visitors will find you on their phone.</p>
+    <p class="lead">Every website is clean, fast and easy to use on mobile — because most of your customers will find you on their phone.</p>
     <div class="cards">
-      <article class="card">
-        <div class="icon" aria-hidden="true">💼</div>
-        <h3>Portfolio Websites</h3>
+      <article class="card"><div class="icon">🏪</div><h3>Small Business Websites</h3>
+        <p>Give your cafe, bakery, clinic or shop a trusted online home.</p>
+        <ul><li>Menu, services &amp; prices</li><li>Location &amp; opening hours</li><li>WhatsApp order / booking buttons</li></ul></article>
+      <article class="card"><div class="icon">🛒</div><h3>Online Stores</h3>
+        <p>Sell your products with a proper store your customers enjoy using.</p>
+        <ul><li>Products, search &amp; filters</li><li>Cart &amp; checkout flow</li><li>Cash on delivery setup</li></ul></article>
+      <article class="card"><div class="icon">🎯</div><h3>Landing Pages</h3>
+        <p>One focused page built to turn visitors into enquiries and sales.</p>
+        <ul><li>Clear offer &amp; pricing</li><li>Strong call to action</li><li>Fast loading, mobile-first</li></ul></article>
+      <article class="card"><div class="icon">💼</div><h3>Portfolio Websites</h3>
         <p>Show your work, skills and story in one professional place.</p>
-        <ul><li>About &amp; services</li><li>Project gallery</li><li>Contact section</li></ul>
-      </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true">🏪</div>
-        <h3>Small Business Websites</h3>
-        <p>Give your shop or service a trusted online home.</p>
-        <ul><li>Services &amp; prices</li><li>Location &amp; hours</li><li>WhatsApp / call buttons</li></ul>
-      </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true">🎯</div>
-        <h3>Landing Pages</h3>
-        <p>One focused page built to turn visitors into enquiries.</p>
-        <ul><li>Clear offer</li><li>Strong call to action</li><li>Fast loading</li></ul>
-      </article>
-      <article class="card">
-        <div class="icon" aria-hidden="true">🦁</div>
-        <h3>Custom Websites</h3>
+        <ul><li>About &amp; services</li><li>Project gallery</li><li>Contact section</li></ul></article>
+      <article class="card"><div class="icon">🧰</div><h3>Tools &amp; Dashboards</h3>
+        <p>Useful web tools and admin dashboards for your business.</p>
+        <ul><li>Calculators &amp; converters</li><li>PDF &amp; image tools</li><li>Clients, orders &amp; invoices</li></ul></article>
+      <article class="card"><div class="icon">🦁</div><h3>Custom Websites</h3>
         <p>Have a different idea? We plan it together and build it step by step.</p>
-        <ul><li>Custom sections</li><li>Your brand colours</li><li>Mobile-first design</li></ul>
+        <ul><li>Custom sections &amp; features</li><li>Your brand colours</li><li>Premium dark / light design</li></ul></article>
+    </div>
+  </section>
+
+  <section id="work" class="reveal">
+    <p class="kicker">Projects</p>
+    <h2>Selected work &amp; live demos</h2>
+    <p class="lead">Real, working demos you can open and try right now — this is the quality your website will get.</p>
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="filter active" data-f="all">All</button>
+      <button class="filter" data-f="business">Business</button>
+      <button class="filter" data-f="store">Store</button>
+      <button class="filter" data-f="landing">Landing</button>
+      <button class="filter" data-f="tools">Tools</button>
+    </div>
+    <div class="cards" id="projects">
+      <article class="card project" data-cat="business">
+        <div class="icon">🥐</div><h3>Fresh Bite Bakery</h3>
+        <p>Small business demo — menu categories, prices, opening hours and a WhatsApp order section for a local bakery.</p>
+        <div class="tags"><span class="tag">Small Business</span><span class="tag">Menu</span><span class="tag">WhatsApp Orders</span></div>
+        <span class="status">● LIVE DEMO</span><br>
+        <a class="demo-link" href="demo-small-business/">View demo →</a>
+      </article>
+      <article class="card project" data-cat="store">
+        <div class="icon">🛍️</div><h3>Nova Store Premium</h3>
+        <p>Online store demo — product search, filters, sorting, cart drawer, checkout with cash on delivery and order tracking view.</p>
+        <div class="tags"><span class="tag">Online Store</span><span class="tag">Cart &amp; Checkout</span><span class="tag">COD</span></div>
+        <span class="status">● LIVE DEMO</span><br>
+        <a class="demo-link" href="demo-online-store/">View demo →</a>
+      </article>
+      <article class="card project" data-cat="landing">
+        <div class="icon">🎓</div><h3>SpeakEasy Landing Page</h3>
+        <p>Course landing page demo — pricing plans, FAQ and a signup form, designed to convert visitors into students.</p>
+        <div class="tags"><span class="tag">Landing Page</span><span class="tag">Pricing</span><span class="tag">Signup Form</span></div>
+        <span class="status">● LIVE DEMO</span><br>
+        <a class="demo-link" href="demo-landing-page/">View demo →</a>
+      </article>
+      <article class="card project" data-cat="tools">
+        <div class="icon">🌦️</div><h3>Live API Tools</h3>
+        <p>Live weather for any city and a real-time currency converter, powered by free public APIs.</p>
+        <div class="tags"><span class="tag">Live Weather</span><span class="tag">Currency</span><span class="tag">APIs</span></div>
+        <span class="status">● LIVE DEMO</span><br>
+        <a class="demo-link" href="demo-api-tools/">View demo →</a>
+      </article>
+      <article class="card project" data-cat="tools">
+        <div class="icon">🧰</div><h3>Shadow Multi Tools</h3>
+        <p>A full multi-tool website with <b style="color:var(--gold2)">57 working tools</b> — 30 PDF tools (merge, split, compress, sign, OCR), calculators, QR code, password generator, image tools and more, with 7 switchable themes.</p>
+        <div class="tags"><span class="tag">57 Tools</span><span class="tag">PDF Tools</span><span class="tag">7 Themes</span></div>
+        <span class="status">● SHOWCASE</span><br>
+        <a class="demo-link" href="#contact">Ask me for a live tour →</a>
+      </article>
+      <article class="card project" data-cat="business landing">
+        <div class="icon">🦁</div><h3>Shadow Portfolio</h3>
+        <p>This website — a premium dark &amp; gold portfolio with animations, project filters and mobile-perfect design, published on GitHub Pages.</p>
+        <div class="tags"><span class="tag">Portfolio</span><span class="tag">Animations</span><span class="tag">Dark / Gold</span></div>
+        <span class="status">● LIVE</span><br>
+        <a class="demo-link" href="#top">You are here →</a>
       </article>
     </div>
   </section>
 
-  <section id="work">
-    <p class="kicker">Work</p>
-    <h2>Selected work</h2>
-    <p class="lead">I am currently building a strong set of demo websites. New projects will be added here as they are completed.</p>
-    <div class="cards">
-      <article class="card">
-        <h3>Shadow Portfolio</h3>
-        <p>This website — a dark, professional portfolio built with HTML and CSS and published on GitHub Pages.</p>
-        <span class="status">LIVE</span>
-      </article>
-      <article class="card">
-        <h3>Small Business Demo</h3>
-        <p>Fresh Bite Bakery — a demo website for a local business, with menu, prices, opening hours and order section.</p>
-        <span class="status">LIVE DEMO</span>
-        <p style="margin-top:14px"><a href="demo-small-business/" style="color:var(--accent2);font-weight:700;text-decoration:none">View demo →</a></p>
-      </article>
-      <article class="card">
-        <h3>Online Store Demo</h3>
-        <p>Nova Store — a demo online store with product filters, prices and a working add-to-cart counter.</p>
-        <span class="status">LIVE DEMO</span>
-        <p style="margin-top:14px"><a href="demo-online-store/" style="color:var(--accent2);font-weight:700;text-decoration:none">View demo →</a></p>
-      </article>
-      <article class="card">
-        <h3>Landing Page Demo</h3>
-        <p>SpeakEasy — a focused landing page with pricing plans, FAQ and a signup form, designed to convert visitors into customers.</p>
-        <span class="status">LIVE DEMO</span>
-        <p style="margin-top:14px"><a href="demo-landing-page/" style="color:var(--accent2);font-weight:700;text-decoration:none">View demo →</a></p>
-      </article>
+  <section id="skills" class="reveal">
+    <p class="kicker">Skills &amp; Tools</p>
+    <h2>What I work with</h2>
+    <p class="lead">Modern tools, premium design sense, and honest communication in simple language.</p>
+    <div class="skills">
+      <div class="skill-group"><h3>🎨 Design</h3>
+        <div class="skill"><label>UI / UX Design <span>Premium layouts</span></label><div class="bar"><i data-w="88"></i></div></div>
+        <div class="skill"><label>Mobile-First Design <span>Phone perfect</span></label><div class="bar"><i data-w="92"></i></div></div>
+        <div class="skill"><label>Dark / Gold Branding <span>Colour themes</span></label><div class="bar"><i data-w="90"></i></div></div>
+        <div class="skill"><label>Animations &amp; Motion <span>Smooth feel</span></label><div class="bar"><i data-w="84"></i></div></div>
+      </div>
+      <div class="skill-group"><h3>💻 Development</h3>
+        <div class="skill"><label>HTML &amp; CSS <span>Clean code</span></label><div class="bar"><i data-w="90"></i></div></div>
+        <div class="skill"><label>JavaScript <span>Interactive features</span></label><div class="bar"><i data-w="82"></i></div></div>
+        <div class="skill"><label>GitHub &amp; GitHub Pages <span>Live publishing</span></label><div class="bar"><i data-w="86"></i></div></div>
+        <div class="skill"><label>APIs &amp; Live Data <span>Weather, currency</span></label><div class="bar"><i data-w="78"></i></div></div>
+      </div>
+      <div class="skill-group"><h3>🚀 Business</h3>
+        <div class="skill"><label>Online Stores <span>Cart &amp; checkout</span></label><div class="bar"><i data-w="84"></i></div></div>
+        <div class="skill"><label>Dashboards &amp; Tools <span>CRM, invoices</span></label><div class="bar"><i data-w="85"></i></div></div>
+        <div class="skill"><label>Basic SEO <span>Google-ready titles</span></label><div class="bar"><i data-w="76"></i></div></div>
+        <div class="skill"><label>Client Communication <span>Urdu &amp; English</span></label><div class="bar"><i data-w="94"></i></div></div>
+      </div>
     </div>
   </section>
 
-  <section id="pricing">
+  <section id="pricing" class="reveal">
     <p class="kicker">Pricing</p>
     <h2>Simple starter packages</h2>
-    <p class="lead">Honest starter pricing while I build my client portfolio. Domain and hosting are paid by the client. International pricing in USD available on request.</p>
+    <p class="lead">Honest starter pricing while I build my client portfolio. Domain and hosting are paid by the client. International pricing in USD available on request. Booking: 50% advance, 50% when your website is ready.</p>
     <div class="cards">
-      <article class="card">
-        <h3>Basic — Rs. 9,999</h3>
+      <article class="card price-card">
+        <h3>Basic</h3>
+        <p class="price">Rs. 9,999 <small>/ one-time</small></p>
         <p>Landing / one-page website</p>
-        <ul>
-          <li>Hero, services, about, contact</li>
-          <li>WhatsApp / call button</li>
-          <li>Mobile-friendly design</li>
-          <li>2 revisions</li>
-        </ul>
+        <ul><li>Hero, services, about, contact</li><li>WhatsApp / call button</li><li>Mobile-friendly design</li><li>2 revisions</li></ul>
+        <div class="actions" style="justify-content:flex-start"><a class="btn secondary" href="#contact">Choose Basic</a></div>
       </article>
-      <article class="card">
-        <h3>Standard — Rs. 19,999</h3>
+      <article class="card price-card featured">
+        <span class="pop">MOST POPULAR</span>
+        <h3>Standard</h3>
+        <p class="price">Rs. 19,999 <small>/ one-time</small></p>
         <p>Small business website, up to 5 pages/sections</p>
-        <ul>
-          <li>Everything in Basic</li>
-          <li>Menu, prices or gallery</li>
-          <li>Location &amp; opening hours</li>
-          <li>Basic SEO titles</li>
-          <li>3 revisions</li>
-        </ul>
+        <ul><li>Everything in Basic</li><li>Menu, prices or gallery</li><li>Location &amp; opening hours</li><li>Basic SEO titles</li><li>3 revisions</li></ul>
+        <div class="actions" style="justify-content:flex-start"><a class="btn" href="#contact">Choose Standard</a></div>
       </article>
-      <article class="card">
-        <h3>Premium — Rs. 39,999</h3>
+      <article class="card price-card">
+        <h3>Premium</h3>
+        <p class="price">Rs. 39,999 <small>/ one-time</small></p>
         <p>Online store / advanced website</p>
-        <ul>
-          <li>Products, cart &amp; checkout flow</li>
-          <li>Cash on delivery setup</li>
-          <li>Orders view</li>
-          <li>Handover guidance</li>
-          <li>3 revisions</li>
-        </ul>
+        <ul><li>Products, cart &amp; checkout flow</li><li>Cash on delivery setup</li><li>Orders view</li><li>Handover guidance</li><li>3 revisions</li></ul>
+        <div class="actions" style="justify-content:flex-start"><a class="btn secondary" href="#contact">Choose Premium</a></div>
       </article>
     </div>
   </section>
 
-  <section id="process">
+  <section id="process" class="reveal">
     <p class="kicker">Process</p>
-    <h2>Simple, clear, step by step</h2>
-    <p class="lead">No confusion. You always know what is happening and what comes next.</p>
+    <h2>How we work together</h2>
+    <p class="lead">Simple and clear — you always know what is happening and what comes next. Nothing goes live without your approval.</p>
     <div class="steps">
-      <article class="step"><h3>Discuss</h3><p>We talk about your business, your customers and what your website must achieve.</p></article>
-      <article class="step"><h3>Design</h3><p>I design the look and structure, and you review it before building.</p></article>
-      <article class="step"><h3>Build</h3><p>Your website is built mobile-first, fast and professional.</p></article>
-      <article class="step"><h3>Launch</h3><p>We publish it live and check everything together.</p></article>
+      <article class="step"><h3>💬 Message</h3><p>Message me about your business. We discuss what your website needs — menu, store, booking or anything else.</p></article>
+      <article class="step"><h3>👀 Free Demo</h3><p>I show you a demo first, so you can see the look and feel before you decide. No pressure.</p></article>
+      <article class="step"><h3>🤝 Advance</h3><p>Happy with the demo? Book your project with 50% advance. The rest is paid when your website is ready.</p></article>
+      <article class="step"><h3>🚀 Website Live</h3><p>Your website is built, checked together, and published live. I guide you on how to use it.</p></article>
     </div>
   </section>
 
-  <section id="about">
-    <p class="kicker">About</p>
+  <section id="about" class="reveal">
+    <p class="kicker">Profile</p>
     <h2>About Shadow</h2>
-    <p class="lead">I am building my website and freelancing journey with one clear focus: clean design, honest communication and work that keeps improving. I work with clients in Pakistan and internationally, and I treat every project — small or big — with care.</p>
-    <div class="cards">
-      <article class="card"><h3>Skills</h3><p>HTML · CSS · GitHub · GitHub Pages · Responsive design</p></article>
-      <article class="card"><h3>Working style</h3><p>Simple language, clear updates, and approval before anything goes live.</p></article>
-      <article class="card"><h3>Currently</h3><p>Strengthening my portfolio and demo websites, and open to website projects.</p></article>
+    <p class="lead">I am building my website freelancing journey with one clear focus: premium design, honest communication and work that keeps improving. First clients are welcome — you get starter pricing and full attention on your project.</p>
+    <div class="profile">
+      <div class="id-card">
+        <div class="avatar" aria-hidden="true">🦁</div>
+        <h3>SHADOW</h3>
+        <p class="role">Website Designer &amp; Developer</p>
+        <div class="id-row"><span>Clients</span><b>Pakistan &amp; International</b></div>
+        <div class="id-row"><span>Languages</span><b>Urdu · English</b></div>
+        <div class="id-row"><span>Starting at</span><b>Rs. 9,999</b></div>
+        <div class="id-row"><span>Status</span><b style="color:#4ade80">● Open for projects</b></div>
+      </div>
+      <div class="cards" style="align-content:start">
+        <article class="card"><div class="icon">🎯</div><h3>Working style</h3><p>Simple language, clear updates, demo before decision, and approval before anything goes live.</p></article>
+        <article class="card"><div class="icon">📱</div><h3>Mobile-first</h3><p>Your customers are on their phones — every website is designed phone-perfect first.</p></article>
+        <article class="card"><div class="icon">🤝</div><h3>First clients welcome</h3><p>No fake reviews here. I am taking my first clients now with starter pricing — your project gets my full focus, and your honest review will be the first one featured.</p></article>
+        <article class="card"><div class="icon">🌍</div><h3>Local &amp; international</h3><p>Pakistan packages in PKR, international packages in USD on request. English communication handled clearly.</p></article>
+      </div>
     </div>
   </section>
 
-  <section id="contact">
+  <section id="faq" class="reveal">
+    <p class="kicker">FAQ</p>
+    <h2>Common questions</h2>
+    <p class="lead">Everything clients usually ask before starting.</p>
+    <div class="faq">
+      <details><summary>How much does a website cost?</summary><p>Starter packages: Basic Rs. 9,999 (one-page), Standard Rs. 19,999 (small business, up to 5 sections), Premium Rs. 39,999 (online store / advanced). International pricing in USD is available on request.</p></details>
+      <details><summary>How do I start?</summary><p>Message me about your business. I will show you a demo first. If you like it, we book with 50% advance and I start building. The remaining 50% is paid when your website is ready.</p></details>
+      <details><summary>Do I pay for domain and hosting?</summary><p>Yes — domain (your website name) and hosting are paid by you, directly to the provider, so they stay in your name and under your control. I guide you through it step by step.</p></details>
+      <details><summary>Will my website work on mobile?</summary><p>Yes, 100%. Every website is designed mobile-first and checked on phone sizes before launch.</p></details>
+      <details><summary>Can customers order on WhatsApp from my website?</summary><p>Yes. I add WhatsApp order / booking buttons so customers can message you in one tap — perfect for cafes, bakeries and shops.</p></details>
+      <details><summary>Can you make an online store with cash on delivery?</summary><p>Yes, that is the Premium package — products, cart, checkout flow and cash on delivery setup, like the Nova Store demo above.</p></details>
+      <details><summary>I am outside Pakistan. Can we work together?</summary><p>Yes, I work with international clients too. Message me and I will share USD packages and the payment method for your country.</p></details>
+      <details><summary>What if I want changes?</summary><p>Every package includes revisions (2–3 depending on the package), and nothing goes live without your approval.</p></details>
+    </div>
+  </section>
+
+  <section id="contact" class="reveal">
     <div class="cta">
       <p class="kicker">Contact</p>
       <h2>Have a website in mind?</h2>
-      <p>Tell me about your project on GitHub, and let's plan your professional website together.</p>
+      <p>Tell me about your business and I will show you a demo first — free, no pressure. First clients get starter pricing and my full attention.</p>
+      <div class="wa-box">
+        <div class="msg">Assalam-o-Alaikum Shadow! 👋 Mujhe apne business ke liye website chahiye. Demo dikha dein?</div>
+        <small>💬 WhatsApp par yehi message bhejna hai — page par number jald add ho raha hai. Abhi ke liye GitHub ya Facebook page “Shadow Web Design” par message kar dein.</small>
+      </div>
       <div class="actions">
-        <a class="btn" href="https://github.com/Princeoye456">Contact me on GitHub</a>
+        <a class="btn wa" href="https://github.com/Princeoye456">💬 Message Shadow</a>
+        <a class="btn secondary" href="#work">See Demos First</a>
       </div>
     </div>
   </section>
 </main>
 
-<footer>© 2026 Shadow · Website Designer &amp; Developer · Pakistan &amp; International</footer>
+<footer>
+  <a class="logo" href="#top">SHADOW<span>.</span></a>
+  <p style="margin-top:10px">© 2026 Shadow · Website Designer &amp; Developer · Pakistan &amp; International<br>
+  Premium websites starting Rs. 9,999 · Demo first, then decide</p>
+</footer>
+<button id="topBtn" aria-label="Back to top">↑</button>
+
+<script>
+// Typing effect
+(function(){
+  var words=["Small Business Websites","Online Stores","Landing Pages","Portfolio Websites","Tools & Dashboards"];
+  var el=document.getElementById('typed'),wi=0,ci=0,del=false;
+  function tick(){
+    var w=words[wi];
+    el.textContent=w.slice(0,ci);
+    if(!del){ci++;if(ci>w.length){del=true;return setTimeout(tick,1600);}}
+    else{ci--;if(ci===0){del=false;wi=(wi+1)%words.length;}}
+    setTimeout(tick,del?38:72);
+  }
+  tick();
+})();
+// Marquee chips
+(function(){
+  var items=["🏪 Small Business","🛒 Online Store","🎯 Landing Page","💼 Portfolio","🧰 57 Multi Tools","📱 Mobile-First","🦁 Dark / Gold Design","💬 WhatsApp Orders","🌍 Pakistan & International","⚡ Fast Loading"];
+  var track=document.getElementById('marquee'),html='';
+  for(var r=0;r<2;r++) items.forEach(function(t){html+='<span class="chip"><b>◆</b> '+t+'</span>';});
+  track.innerHTML=html;
+})();
+// Reveal on scroll + counters + skill bars
+(function(){
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      e.target.classList.add('in');
+      e.target.querySelectorAll('.bar i').forEach(function(b){b.style.width=b.dataset.w+'%';});
+      io.unobserve(e.target);
+    });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(s){io.observe(s);});
+  var cio=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      var el=e.target,to=+el.dataset.to,n=0,step=Math.max(1,Math.round(to/40));
+      var t=setInterval(function(){n+=step;if(n>=to){n=to;clearInterval(t);}el.textContent=n;},28);
+      cio.unobserve(el);
+    });
+  },{threshold:.5});
+  document.querySelectorAll('.count').forEach(function(c){cio.observe(c);});
+})();
+// Project filters
+document.querySelectorAll('.filter').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    document.querySelectorAll('.filter').forEach(function(b){b.classList.remove('active');});
+    btn.classList.add('active');
+    var f=btn.dataset.f;
+    document.querySelectorAll('.project').forEach(function(p){
+      p.classList.toggle('hide',f!=='all'&&p.dataset.cat.split(' ').indexOf(f)===-1);
+    });
+  });
+});
+// Card glow follows mouse
+document.querySelectorAll('.card').forEach(function(c){
+  c.addEventListener('mousemove',function(e){
+    var r=c.getBoundingClientRect();
+    c.style.setProperty('--mx',((e.clientX-r.left)/r.width*100)+'%');
+    c.style.setProperty('--my',((e.clientY-r.top)/r.height*100)+'%');
+  });
+});
+// Scroll progress + back to top
+var topBtn=document.getElementById('topBtn'),prog=document.getElementById('progress');
+window.addEventListener('scroll',function(){
+  var h=document.documentElement,max=h.scrollHeight-h.clientHeight;
+  prog.style.width=(max>0?h.scrollTop/max*100:0)+'%';
+  topBtn.classList.toggle('show',h.scrollTop>600);
+},{passive:true});
+topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+</script>
 </body>
 </html>
