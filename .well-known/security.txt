@@ -1,0 +1,4 @@
+Contact: mailto:shadowwebdesign.pk@gmail.com
+Expires: 2027-12-28T00:00:00.000Z
+Preferred-Languages: ur, en
+Canonical: https://princeoye456.github.io/My-first-repoatery/.well-known/security.txt

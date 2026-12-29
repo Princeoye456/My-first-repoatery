@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://princeoye456.github.io/My-first-repoatery/sitemap.xml
