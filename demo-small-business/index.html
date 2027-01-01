@@ -47,10 +47,19 @@
   .cta p{color:#e7d8c8;max-width:600px;margin:0 auto}
   footer{text-align:center;padding:28px;color:var(--muted);border-top:1px solid var(--line);font-size:14px;font-family:Arial,sans-serif}
   footer a{color:var(--accent2)}
-  @media(max-width:640px){header{padding:14px 5%}nav a{margin-left:12px;font-size:13px}.hero{padding:68px 5% 54px}section{padding:50px 5%}.cta{padding:32px 22px}}
+  .sample-bar{background:#2b2118;color:#fbbf24;text-align:center;padding:9px 16px;font-family:Arial,sans-serif;font-size:13px;font-weight:700;letter-spacing:.08em}
+  .hero-checks{display:flex;flex-wrap:wrap;gap:10px 26px;justify-content:center;margin-top:26px;color:var(--muted);font-family:Arial,sans-serif;font-size:15px;font-weight:600}
+  .hero-checks span::before{content:"✓ ";color:var(--accent2);font-weight:900}
+  .num{font-family:Arial,sans-serif;font-size:14px;font-weight:900;letter-spacing:.14em;color:var(--accent2);margin-bottom:14px}
+  .faq details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+  .faq summary{cursor:pointer;font-weight:700;font-size:17px;min-height:44px;display:flex;align-items:center}
+  .faq p{color:var(--muted);margin-top:8px}
+  .float-order{position:fixed;right:18px;bottom:18px;z-index:60;display:inline-flex;align-items:center;min-height:52px;padding:13px 22px;background:#1faa55;color:#fff;border-radius:999px;font-family:Arial,sans-serif;font-weight:900;font-size:15px;text-decoration:none;box-shadow:0 10px 28px rgba(0,0,0,.25)}
+  @media(max-width:640px){header{padding:14px 5%}nav a{margin-left:12px;font-size:13px}.hero{padding:68px 5% 54px}section{padding:50px 5%}.cta{padding:32px 22px}.float-order{right:14px;bottom:14px}}
 </style>
 </head>
 <body>
+<div class="sample-bar">SAMPLE DEMO — ye asal dukaan nahi, design dikhane ke liye hai</div>
 <header>
   <a class="logo" href="#top">Fresh Bite<span>.</span></a>
   <nav aria-label="Main navigation">
@@ -59,13 +68,14 @@
 </header>
 <main id="top">
   <div class="hero">
-    <div class="badge">Baked fresh every morning</div>
+    <div class="badge">● Bakery · Baked fresh every morning</div>
     <h1>Fresh bread, cakes &amp; pastries, <span>made with love</span></h1>
     <p class="tagline">Start your day with the smell of fresh baking. Visit us for warm bread, celebration cakes and pastries your family will love.</p>
     <div class="actions">
-      <a class="btn" href="#menu">See the Menu</a>
-      <a class="btn secondary" href="#visit">Visit Us</a>
+      <a class="btn" href="#order">💬 WhatsApp Par Order Karo</a>
+      <a class="btn secondary" href="#menu">See the Menu</a>
     </div>
+    <div class="hero-checks"><span>Fresh daily</span><span>Cakes made to order</span><span>Order ek din pehle</span></div>
   </div>
 
   <section id="specialities">
@@ -98,9 +108,9 @@
     <h2>A neighbourhood bakery with a big heart</h2>
     <p class="lead">Fresh Bite started with one simple idea: good baking brings people together. Every morning our ovens start early so your family gets bread and pastries at their freshest.</p>
     <div class="cards">
-      <article class="card"><h3>Fresh Daily</h3><p>Nothing stale, nothing rushed. Baked in small batches through the day.</p></article>
-      <article class="card"><h3>Made to Order</h3><p>Cakes for birthdays, weddings and every sweet celebration in between.</p></article>
-      <article class="card"><h3>Family Recipes</h3><p>Recipes tested at home first, then shared with our neighbourhood.</p></article>
+      <article class="card"><div class="num">01</div><h3>Fresh Daily</h3><p>Nothing stale, nothing rushed. Baked in small batches through the day.</p></article>
+      <article class="card"><div class="num">02</div><h3>Made to Order</h3><p>Cakes for birthdays, weddings and every sweet celebration in between.</p></article>
+      <article class="card"><div class="num">03</div><h3>Family Recipes</h3><p>Recipes tested at home first, then shared with our neighbourhood.</p></article>
     </div>
   </section>
 
@@ -114,15 +124,27 @@
     </div>
   </section>
 
+  <section id="faq">
+    <p class="kicker">FAQ</p>
+    <h2>Aam sawal</h2>
+    <p class="lead">Order se pehle jo sab poochhte hain.</p>
+    <div class="faq">
+      <details><summary>Cake order kitne din pehle karna hai?</summary><p>Kam az kam ek din pehle, taake cake fresh tayyar ho. Bara order ho to 2–3 din pehle bata dein.</p></details>
+      <details><summary>Kya home delivery hai?</summary><p>Demo mein ye jagah aap ki asal maloomat se bhari jayegi — delivery area, charges aur time saaf likha hoga.</p></details>
+      <details><summary>Order kaise karun?</summary><p>WhatsApp button dabayein, item aur date likhein — ek tap mein order dukaan tak pohanch jayega. (Demo hai, asal number nahi laga.)</p></details>
+    </div>
+  </section>
+
   <section id="order">
     <div class="cta">
       <p class="kicker" style="color:#fbbf24">Order Ahead</p>
       <h2>Need a cake for a special day?</h2>
       <p>Order at least one day in advance and we will have it fresh and ready for your celebration.</p>
-      <div class="actions"><a class="btn" href="#visit">Order Your Cake</a></div>
+      <div class="actions"><a class="btn" href="#visit">💬 WhatsApp Par Order Karo</a></div>
     </div>
   </section>
 </main>
-<footer>© 2026 Fresh Bite Bakery · Demo website designed by <a href="../">Shadow</a></footer>
+<a class="float-order" href="#order" aria-label="Order karo (demo)">💬 Order Karo</a>
+<footer>© 2026 Fresh Bite Bakery · SAMPLE DEMO website designed by <a href="../">Shadow</a></footer>
 </body>
 </html>

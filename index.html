@@ -517,6 +517,26 @@ html.view-mobile .try-opt{flex:1 1 100%}
 @media(max-width:640px){.logo{font-size:17px;letter-spacing:.08em}.view-toggle{margin-left:6px;gap:2px}.view-toggle button{padding:8px 7px;font-size:11.5px;min-height:44px}}
 @media print{.theme-bar{display:none!important}}
 
+
+/* ===== Dream Careers structure ideas, apne style mein (2027-01-01) ===== */
+.hero-badge{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);padding:8px 14px;border-radius:999px;color:var(--gold);font-size:13px;font-weight:800;letter-spacing:.06em;margin-bottom:6px}
+.hero-badge i{width:8px;height:8px;border-radius:50%;background:var(--gold);display:block}
+.hero-checks{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;color:var(--muted);font-size:15px;font-weight:600}
+.hero-checks span::before{content:"✓ ";color:var(--gold);font-weight:900}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line2);border:1px solid var(--line2);margin-bottom:1px}
+.split>article{background:var(--surface);padding:32px}
+.split h3{font-size:22px;margin:8px 0 10px}
+.split .split-tag{color:var(--gold);font-size:12px;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+.split p{color:var(--muted);font-size:15px}
+.split ul{list-style:none;margin:18px 0 22px}
+.split li{padding:9px 0;border-top:1px solid var(--line2);font-size:15px}
+.split li b{color:var(--gold)}
+.why-num{font-size:15px;font-weight:900;letter-spacing:.14em;color:var(--gold);margin-bottom:16px}
+.float-contact{position:fixed;right:18px;bottom:86px;z-index:60;display:inline-flex;align-items:center;gap:9px;min-height:52px;padding:13px 20px;background:var(--gold);color:var(--accent-ink);border:1px solid var(--gold);border-radius:999px;font-weight:900;font-size:15px;text-decoration:none;box-shadow:0 10px 28px rgba(0,0,0,.35)}
+.float-contact:hover{filter:brightness(1.08)}
+@media(max-width:640px){.split{grid-template-columns:1fr}.split>article{padding:24px}.float-contact{right:14px;bottom:80px;padding:12px 17px}}
+html.view-mobile .split{grid-template-columns:1fr}
+@media print{.float-contact{display:none!important}}
 </style>
 <!-- theme-panel-v2 2026-12-31: Theme badlo panel header mein sticky, samne nazar aaye -->
 </head>
@@ -560,14 +580,15 @@ html.view-mobile .try-opt{flex:1 1 100%}
 <main id="top">
   <div class="hero">
     <div class="avatar" aria-hidden="true">🦁</div>
-    <div class="badge"><i></i> Available for website projects</div>
+    <div class="hero-badge"><i></i> Website Designer · Pakistan &amp; International</div>
     <h1>I build <span class="grad">premium websites</span> that make your business look trusted</h1>
     <p class="typed-line"><span id="typed">Small Business Websites</span></p>
     <p class="tagline">Hi, I'm Shadow — a website designer &amp; developer working with clients in Pakistan and internationally. Fast, mobile-friendly websites that turn visitors into customers.</p>
     <div class="actions">
-      <a class="btn" href="#contact">Start a Project →</a>
+      <a class="btn" href="mailto:shadowwebdesign.pk@gmail.com?subject=Free%20website%20sample%20chahiye">✉️ Free Sample Ke Liye Email Karo</a>
       <a class="btn secondary" href="#work">See My Work</a>
     </div>
+    <div class="hero-checks"><span>Sample pehle, free</span><span>Saaf fixed price Rs. 9,999 se</span><span>50% advance, baqi ready hone par</span><span>Free hosting par live</span></div>
     <div class="stats">
       <div class="stat"><b><span class="count" data-to="5">5</span></b><span>Live demo projects</span></div>
       <div class="stat"><b><span class="count" data-to="57">57</span>+</b><span>Tools in Multi Tools</span></div>
@@ -809,6 +830,10 @@ html.view-mobile .try-opt{flex:1 1 100%}
     <p class="kicker">Pakistan + International</p>
     <h2>UK aur international clients ke liye bhi</h2>
     <p class="lead">Pakistan ke saath UK aur doosre mulkon ke chhote business ke liye bhi website banti hai. Baat English mein saaf hoti hai, har step par update milta hai, aur website hamesha client ke apne naam par hoti hai.</p>
+    <div class="split">
+      <article><p class="split-tag">Pakistan Clients</p><h3>Pakistan ke business ke liye</h3><p>Urdu mein seedhi baat, WhatsApp order/booking wali website, price pehle saaf.</p><ul><li>Basic <b>Rs. 9,999</b> · Standard <b>Rs. 19,999</b> · Premium <b>Rs. 39,999</b></li><li>50% advance, baqi website ready hone par</li><li>Free hosting par live, domain aap ke naam par</li></ul><a class="btn" href="#pricing">Pakistan Packages →</a></article>
+      <article><p class="split-tag">International Clients</p><h3>UK aur international ke liye</h3><p>Simple English mein saaf baat, scope aur time pehle likha hua, koi surprise nahi.</p><ul><li>Basic <b>$40</b> · Standard <b>$90</b> · Premium <b>$190</b></li><li>50% advance, baqi website ready hone par</li><li>Payoneer / bank transfer — tareeqa pehle tay</li></ul><a class="btn secondary" href="#contact">International Message →</a></article>
+    </div>
     <div class="cards">
       <article class="card"><div class="icon">🌍</div><h3>International Packages</h3><p>Basic $40, Standard $90, Premium $190. Booking 50% advance, baqi website ready hone par.</p><a class="card-link" href="#pricing">Packages dekho →</a></article>
       <article class="card"><div class="icon">💬</div><h3>English Replies</h3><p>Saari baat simple English mein — scope, price aur time pehle saaf likha hota hai, baad mein koi surprise nahi.</p><a class="card-link" href="#contact">Message karo →</a></article>
@@ -818,14 +843,14 @@ html.view-mobile .try-opt{flex:1 1 100%}
   </section>
 
   <section id="about" class="reveal">
-    <p class="kicker">Profile</p>
-    <h2>About Shadow</h2>
-    <p class="lead">I am building my website freelancing journey with one clear focus: premium design, honest communication and work that keeps improving. First clients are welcome — you get starter pricing and full attention on your project.</p>
+    <p class="kicker">Founder</p>
+    <h2>Shadow — Shadow Web Design ka founder</h2>
+    <p class="lead">Main Shadow hun, Shadow Web Design ka founder. Kaam karne walay se seedhi baat hoti hai — koi call center, koi bari team ka jhoota dawa nahi. Premium design, honest communication aur har step par approval. First clients welcome hain: starter pricing aur aap ke project par poora focus.</p>
     <div class="profile">
       <div class="id-card">
         <div class="avatar" aria-hidden="true">🦁</div>
         <h3>SHADOW</h3>
-        <p class="role">Website Designer &amp; Developer</p>
+        <p class="role">Founder · Website Designer &amp; Developer</p>
         <div class="id-row"><span>Clients</span><b>Pakistan &amp; International</b></div>
         <div class="id-row"><span>Languages</span><b>Urdu · English</b></div>
         <div class="id-row"><span>Starting at</span><b>Rs. 9,999</b></div>
@@ -846,10 +871,10 @@ html.view-mobile .try-opt{flex:1 1 100%}
     <h2>Why businesses choose me</h2>
     <p class="lead">No agency confusion, no fake promises — direct baat, demo pehle, aur kaam approval ke saath.</p>
     <div class="why">
-      <article class="card"><div class="icon">👀</div><h3>Demo First</h3><p>Pehle demo dekho, phir decide karo. Pasand na aye to koi pressure nahi.</p><a class="card-link" href="#work">Demos dekho →</a></article>
-      <article class="card"><div class="icon">💰</div><h3>Honest Starter Pricing</h3><p>Rs. 9,999 se shuru, saaf packages. Chhupa kharcha nahi — domain/hosting aap ke naam par.</p><a class="card-link" href="#pricing">Packages dekho →</a></article>
-      <article class="card"><div class="icon">📱</div><h3>Mobile-First</h3><p>Customers phone par hain, is liye har website phone-first design aur test hoti hai.</p><a class="card-link" href="#work">Live demos try karo →</a></article>
-      <article class="card"><div class="icon">💬</div><h3>Simple Language</h3><p>Urdu ya English — saaf updates, har step par approval, kuch bhi live aap ki marzi ke baghair nahi.</p><a class="card-link" href="#process">Process dekho →</a></article>
+      <article class="card"><div class="why-num">01</div><h3>Demo First</h3><p>Sample pehle, free. Aap ke business ke naam ka sample dekh kar decide karo — pasand na aye to koi pressure nahi.</p><a class="card-link" href="#work">Demos dekho →</a></article>
+      <article class="card"><div class="why-num">02</div><h3>Honest Starter Pricing</h3><p>Saaf fixed price: Rs. 9,999 / 19,999 / 39,999, international $40 / $90 / $190. Chhupa kharcha nahi.</p><a class="card-link" href="#pricing">Packages dekho →</a></article>
+      <article class="card"><div class="why-num">03</div><h3>Mobile-First</h3><p>Seedhi baat, free hosting: website GitHub Pages / Render par free live, phone-first design aur test ke saath.</p><a class="card-link" href="#work">Live demos try karo →</a></article>
+      <article class="card"><div class="why-num">04</div><h3>Simple Language</h3><p>Urdu ya English — saaf updates, har step par approval, kuch bhi live aap ki marzi ke baghair nahi.</p><a class="card-link" href="#process">Process dekho →</a></article>
       <article class="card"><div class="icon">⚡</div><h3>Fast &amp; Premium</h3><p>Dark premium look, smooth animations aur fast loading — business trusted lagta hai.</p><a class="card-link" href="#work">Kaam dekho →</a></article>
       <article class="card"><div class="icon">🤝</div><h3>50% Advance Only</h3><p>Aadha pehle, aadha website ready hone par. Dono taraf ka bharosa barabar.</p><a class="card-link" href="#contact">Start karo →</a></article>
     </div>
@@ -970,6 +995,7 @@ html.view-mobile .try-opt{flex:1 1 100%}
     <h2>Common questions</h2>
     <p class="lead">Everything clients usually ask before starting.</p>
     <div class="faq">
+      <details><summary>Kya pehle free sample / consultation mil sakta hai?</summary><p>Han, bilkul free. Email par apne business ka naam aur kaam bata dein — main chhota sample bana kar dikha dunga. Pasand aye to aage baat hogi, na aye to koi pressure aur koi kharcha nahi.</p></details>
       <details><summary>How much does a website cost?</summary><p>Starter packages: Basic Rs. 9,999 (one-page), Standard Rs. 19,999 (small business, up to 5 sections), Premium Rs. 39,999 (online store / advanced). International: Basic $40, Standard $90, Premium $190.</p></details>
       <details><summary>How do I start?</summary><p>Message me about your business. I will show you a demo first. If you like it, we book with 50% advance and I start building. The remaining 50% is paid when your website is ready.</p></details>
       <details><summary>Do I pay for domain and hosting?</summary><p>Yes — domain (your website name) and hosting are paid by you, directly to the provider, so they stay in your name and under your control. I guide you through it step by step.</p></details>
@@ -1004,6 +1030,7 @@ html.view-mobile .try-opt{flex:1 1 100%}
   <p style="margin-top:10px">© 2026 Shadow · Website Designer &amp; Developer · Pakistan &amp; International<br>
   Premium websites starting Rs. 9,999 · International $40 se shuru · Demo first, then decide<br>Privacy: contact maloomat sirf jawab aur kaam ke liye istemal hoti hai, bechi nahi jati. Terms: scope, price, 50% advance aur revisions kaam shuru hone se pehle saaf tay hote hain.</p>
 </footer>
+<a class="float-contact" href="mailto:shadowwebdesign.pk@gmail.com?subject=Free%20website%20sample%20chahiye" aria-label="Email karo, free sample ke liye">✉️ Free Sample</a>
 <button type="button" id="topBtn" aria-label="Back to top">↑</button>
 
 <script>
