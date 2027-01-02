@@ -656,10 +656,46 @@ html.view-mobile .hero{padding:72px 6% 60px}
   .theme-btn i{width:20px;height:20px}
 }
 @media(prefers-reduced-motion:reduce){.theme-btn{transition:none}}
+
+/* ===== Fix pass 2027-01-02: compact header, spacing, equal cards ===== */
+html{scroll-padding-top:168px}
+header{padding:12px 6% 10px;row-gap:8px}
+.theme-bar{margin-top:2px;padding:8px 10px}
+.theme-btn{min-height:44px;padding:7px 12px;font-size:13px}
+.theme-label{font-size:14px}
+section{padding:72px 6%}
+.hero{padding:72px 6% 64px}
+.card{display:flex;flex-direction:column}
+.card .card-link,.card .demo-link{margin-top:auto;padding-top:16px}
+.card ul{margin-bottom:4px}
+.skill .bar{display:none}
+.skill{padding:10px 0;border-top:1px solid var(--line2);margin:0}
+.skill label{margin:0}
+html[data-mode="day"]{--accent-ink:#141005}
+.sample-items{grid-template-columns:repeat(3,1fr)}
+@media(max-width:640px){
+  html{scroll-padding-top:158px}
+  header{padding:10px 5% 8px}
+  .hero{padding:48px 6% 48px}
+  section{padding:52px 6%}
+  .theme-label{display:none}
+  .theme-btn{padding:7px 10px}
+  .sample-items{grid-template-columns:1fr}
+  .float-contact{font-size:14px;padding:11px 16px;min-height:48px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  h1{font-size:40px}
+}
+html.view-mobile{scroll-padding-top:158px}
+html.view-mobile .theme-label{display:none}
+html.view-mobile section{padding:52px 6%}
+html.view-mobile .hero{padding:48px 6%}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--gold);color:#141005;padding:12px 18px;z-index:100;font-weight:800}
+.skip-link:focus{left:12px;top:12px}
 </style>
 <!-- theme-panel-v2 2026-12-31: Theme badlo panel header mein sticky, samne nazar aaye -->
 </head>
 <body>
+<a class="skip-link" href="#services">Skip to content</a>
 <div id="progress"></div>
 
 <header>
@@ -670,18 +706,8 @@ html.view-mobile .hero{padding:72px 6% 60px}
   </div>
   <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu kholo" aria-expanded="false" aria-controls="mainNav">☰</button>
   <nav id="mainNav" aria-label="Main navigation">
-    <a href="#services">Services</a>
-    <a href="#work">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#backend">Backend/Hosting</a>
-    <a href="#try">Live Try</a>
-    <a href="#pricing">Pricing</a>
-    <a href="#process">Process</a>
-    <a href="#international">International</a>
-    <a href="#invoices">Invoice</a>
-    <a href="#security">Security</a>
-    <a href="#faq">FAQ</a>
-    <a href="#contact">Contact</a>
+    <a href="#services">Services</a><a href="#work">Projects</a><a href="#pricing">Pricing</a>
+    <a href="#process">Process</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
   </nav>
 <div class="theme-bar" role="group" aria-label="Theme badlo">
   <span class="theme-label">🎨 Theme badlo:</span>
@@ -710,8 +736,8 @@ html.view-mobile .hero{padding:72px 6% 60px}
     </div>
     <div class="hero-checks"><span>Sample pehle, free</span><span>Saaf fixed price Rs. 9,999 se</span><span>50% advance, baqi ready hone par</span><span>Free hosting par live</span></div>
     <div class="stats">
-      <div class="stat"><b><span class="count" data-to="5">5</span></b><span>Live demo projects</span></div>
-      <div class="stat"><b><span class="count" data-to="57">57</span>+</b><span>Tools in Multi Tools</span></div>
+      <div class="stat"><b><span class="count" data-to="4">4</span></b><span>Live demo projects</span></div>
+      <div class="stat"><b><span class="count" data-to="100">100</span>+</b><span>Tools in Multi Tools</span></div>
       <div class="stat"><b>Rs. 9,999</b><span>Starting package</span></div>
       <div class="stat"><b>Phone-first</b><span>Design, phone par test</span></div>
     </div>
@@ -724,26 +750,26 @@ html.view-mobile .hero{padding:72px 6% 60px}
     <div class="cards">
       <article class="card"><div class="icon">🏪</div><h3>Small Business Websites</h3>
         <p>Give your cafe, bakery, clinic or shop a trusted online home.</p>
-        <ul><li>Menu, services &amp; prices</li><li>Location &amp; opening hours</li><li>WhatsApp order / booking buttons</li></ul><a class="card-link" href="demo-small-business/">Fresh Bite demo dekho →</a></article>
+        <ul><li>Menu, services &amp; prices</li><li>Location &amp; opening hours</li><li>WhatsApp order / booking buttons</li></ul><a class="card-link" href="demo-small-business/">View Fresh Bite demo →</a></article>
       <article class="card"><div class="icon">🛒</div><h3>Online Stores</h3>
         <p>Sell your products with a proper store your customers enjoy using.</p>
-        <ul><li>Products, search &amp; filters</li><li>Cart &amp; checkout flow</li><li>Cash on delivery setup</li></ul><a class="card-link" href="demo-online-store/">Nova Store demo dekho →</a></article>
+        <ul><li>Products, search &amp; filters</li><li>Cart &amp; checkout flow</li><li>Cash on delivery setup</li></ul><a class="card-link" href="demo-online-store/">View Nova Store demo →</a></article>
       <article class="card"><div class="icon">🎯</div><h3>Landing Pages</h3>
         <p>One focused page built to turn visitors into enquiries and sales.</p>
-        <ul><li>Clear offer &amp; pricing</li><li>Strong call to action</li><li>Fast loading, mobile-first</li></ul><a class="card-link" href="demo-landing-page/">SpeakEasy demo dekho →</a></article>
+        <ul><li>Clear offer &amp; pricing</li><li>Strong call to action</li><li>Fast loading, mobile-first</li></ul><a class="card-link" href="demo-landing-page/">View SpeakEasy demo →</a></article>
       <article class="card"><div class="icon">💼</div><h3>Portfolio Websites</h3>
         <p>Show your work, skills and story in one professional place.</p>
-        <ul><li>About &amp; services</li><li>Project gallery</li><li>Contact section</li></ul><a class="card-link" href="#work">Projects dekho →</a></article>
-      <article class="card"><div class="preview" aria-hidden="true"><div class="mock"><div class="barline"></div><div class="line m"></div><div class="line s"></div><span class="pill">Multi Tools</span></div><span class="big-emoji">🧰</span></div><h3>Tools &amp; Dashboards</h3>
+        <ul><li>About &amp; services</li><li>Project gallery</li><li>Contact section</li></ul><a class="card-link" href="#work">View projects →</a></article>
+      <article class="card"><div class="icon">🧰</div><h3>Tools &amp; Dashboards</h3>
         <p>Useful web tools and admin dashboards for your business.</p>
-        <ul><li>Calculators &amp; converters</li><li>PDF &amp; image tools</li><li>Clients, orders &amp; invoices</li></ul><a class="card-link" href="#work">Tools showcase dekho →</a></article>
-      <article class="card"><div class="preview" aria-hidden="true"><div class="mock"><div class="barline"></div><div class="line m"></div><div class="line s"></div><span class="pill">Shadow</span></div><span class="big-emoji">🦁</span></div><h3>Custom Websites</h3>
+        <ul><li>Calculators &amp; converters</li><li>PDF &amp; image tools</li><li>Clients, orders &amp; invoices</li></ul><a class="card-link" href="#work">View tools showcase →</a></article>
+      <article class="card"><div class="icon">🦁</div><h3>Custom Websites</h3>
         <p>Have a different idea? We plan it together and build it step by step.</p>
-        <ul><li>Custom sections &amp; features</li><li>Your brand colours</li><li>Premium dark / light design</li></ul><a class="card-link" href="#contact">Apna idea batao →</a></article>
+        <ul><li>Custom sections &amp; features</li><li>Your brand colours</li><li>Premium dark / light design</li></ul><a class="card-link" href="#contact">Tell me your idea →</a></article>
       <article class="card"><div class="icon">🤖</div><h3>Next.js + AI Websites</h3>
-        <p>Modern, tez website AI chatbot ke saath — customer ko jawab foran mile, aap ka waqt bache.</p>
+        <p>A modern, fast website with an AI chatbot that answers customers instantly.</p>
         <ul><li>Next.js modern stack, fast loading</li><li>AI chatbot (timings, prices, location)</li><li>Standard $90 / Premium $190 mein add-on, client ki zaroorat par</li></ul>
-        <a class="card-link" href="#try">Live Try mein sample dekho →</a></article>
+        <a class="card-link" href="#try">Try a live sample →</a></article>
     </div>
   </section>
 
@@ -789,38 +815,38 @@ html.view-mobile .hero{padding:72px 6% 60px}
       </article>
       <article class="card project" data-cat="tools">
         <div class="icon">🧰</div><h3>Shadow Multi Tools</h3>
-        <p>A full multi-tool website with <b style="color:var(--gold2)">57 working tools</b> — 30 PDF tools (merge, split, compress, sign, OCR), calculators, QR code, password generator, image tools and more, with 7 switchable themes.</p>
-        <div class="tags"><span class="tag">57 Tools</span><span class="tag">PDF Tools</span><span class="tag">7 Themes</span></div>
+        <p>A full multi-tool website with <b style="color:var(--gold2)">100+ working tools</b> — PDF, image, calculator, QR, password and business tools, with 7 switchable themes.</p>
+        <div class="tags"><span class="tag">100+ Tools</span><span class="tag">PDF Tools</span><span class="tag">7 Themes</span></div>
         <span class="status">● SHOWCASE</span><br>
-        <a class="demo-link" href="#contact" aria-label="Multi Tools live tour ke liye contact karo">▶ Live tour ke liye message →</a>
+        <a class="demo-link" href="#contact" aria-label="Multi Tools live tour ke liye contact karo">▶ Message for a live tour →</a>
       </article>
       <article class="card project" data-cat="business landing">
         <div class="icon">🦁</div><h3>Shadow Portfolio</h3>
         <p>This website — a premium dark &amp; gold portfolio with animations, project filters and mobile-first design, published on GitHub Pages.</p>
         <div class="tags"><span class="tag">Portfolio</span><span class="tag">Animations</span><span class="tag">Dark / Gold</span></div>
         <span class="status">● LIVE</span><br>
-        <a class="demo-link" href="#top" aria-label="Portfolio ke top par jao">↑ Top par jao →</a>
+        <a class="demo-link" href="#top" aria-label="Portfolio ke top par jao">↑ Back to top →</a>
       </article>
       <article class="card project" data-cat="store tools">
         <div class="icon">📊</div><h3>Admin Dashboard</h3>
-        <p>Orders, products aur sales ek jagah — store ke peeche ka poora control panel, phone par bhi saaf nazar aata hai.</p>
+        <p>Orders, products and sales in one clear control panel — easy to use on your phone.</p>
         <div class="tags"><span class="tag">Admin Panel</span><span class="tag">Orders</span><span class="tag">Sales</span></div>
         <span class="status">● SHOWCASE</span><br>
-        <a class="demo-link" href="#contact" aria-label="Admin dashboard live tour ke liye contact karo">▶ Live tour ke liye message →</a>
+        <a class="demo-link" href="#contact" aria-label="Admin dashboard live tour ke liye contact karo">▶ Message for a live tour →</a>
       </article>
       <article class="card project" data-cat="business">
         <div class="icon">📅</div><h3>Booking System</h3>
-        <p>Salon, clinic ya cafe ke liye online booking — customer time chune, booking seedha aap tak pahunche.</p>
+        <p>Online booking for salons, clinics and cafes — customers pick a time, you get the booking.</p>
         <div class="tags"><span class="tag">Booking</span><span class="tag">Salon / Clinic</span><span class="tag">WhatsApp</span></div>
         <span class="status">● SHOWCASE</span><br>
-        <a class="demo-link" href="#try" aria-label="Booking sample Live Try mein dekho">▶ Sample try karo →</a>
+        <a class="demo-link" href="#try" aria-label="Booking sample Live Try mein dekho">▶ Try the sample →</a>
       </article>
       <article class="card project" data-cat="business tools">
         <div class="icon">💬</div><h3>AI Chatbot Demo</h3>
-        <p>Restaurant, bakery, clinic aur store ke liye chatbot jo timings, prices aur booking ke sawalon ka jawab de.</p>
+        <p>A chatbot that answers questions about timings, prices and booking.</p>
         <div class="tags"><span class="tag">AI Chatbot</span><span class="tag">Booking</span><span class="tag">24/7 Jawab</span></div>
         <span class="status">● SHOWCASE</span><br>
-        <a class="demo-link" href="#contact" aria-label="Chatbot live tour ke liye contact karo">▶ Live tour ke liye message →</a>
+        <a class="demo-link" href="#contact" aria-label="Chatbot live tour ke liye contact karo">▶ Message for a live tour →</a>
       </article>
     </div>
   </section>
@@ -867,8 +893,8 @@ html.view-mobile .hero{padding:72px 6% 60px}
       <span class="tech-badge"><b>SSL / HTTPS</b><small>Hosting ke saath shamil</small></span>
     </div>
     <div class="cards">
-      <article class="card"><div class="icon">🔐</div><h3>Login System</h3><p>Customer ya staff login chahiye ho to secure login lag sakta hai. Passwords kabhi plain text mein save nahi hote.</p></article>
-      <article class="card"><div class="icon">🗄️</div><h3>Database</h3><p>Orders, bookings ya products save karne ke liye database option — MongoDB, MySQL, Firebase ya Supabase, jo client ke kaam ke liye sahi ho.</p></article>
+      <article class="card"><div class="icon">🔐</div><h3>Login System</h3><p>Secure customer or staff login, added when your project needs it.</p></article>
+      <article class="card"><div class="icon">🗄️</div><h3>Database</h3><p>Save orders, bookings and products with the database that fits your business.</p></article>
       <article class="card"><div class="icon">📩</div><span class="sample-label">SAMPLE DEMO</span><h3>Enquiry Form Demo</h3>
         <p>Ye sirf demo hai: form bharo, entry isi browser mein save hogi, kahin bheji nahi jayegi. Asal website mein ye form client ke email/WhatsApp ya database se jurta hai.</p>
         <form class="enquiry-form" id="enquiryDemoForm" autocomplete="off">
@@ -978,9 +1004,9 @@ html.view-mobile .hero{padding:72px 6% 60px}
     <h2>Hosting with no surprise costs</h2>
     <p class="lead">Free hosting first — domain and hosting always stay in your name.</p>
     <div class="cards">
-      <article class="card"><div class="icon">🆓</div><h3>1 · Free Hosting</h3><p>GitHub Pages ya Cloudflare Pages par website free live ho sakti hai, SSL (HTTPS) shamil. Chhote business ki website ke liye yehi pehla option hai.</p></article>
-      <article class="card"><div class="icon">🌍</div><h3>2 · Apna Domain</h3><p>Apna naam wala address (misal: aapkidukaan.com) chahiye to domain ka kharcha client ka hota hai, seedha provider ko, client ke apne naam par. Main step-by-step guide kar dunga.</p></article>
-      <article class="card"><div class="icon">💳</div><h3>3 · Paid Hosting</h3><p>Sirf zaroorat par — WordPress, business email ya zyada traffic ho to. Kharcha client ke paisay se, renewal ki tareekh aur qeemat pehle bata kar. Bina zaroorat paid hosting nahi bechta.</p></article>
+      <article class="card"><div class="icon">🆓</div><h3>1 · Free Hosting</h3><p>Your website can go live free on GitHub Pages or Cloudflare Pages, SSL included.</p></article>
+      <article class="card"><div class="icon">🌍</div><h3>2 · Apna Domain</h3><p>Want your own address like yourshop.com? You buy it in your name — I guide you step by step.</p></article>
+      <article class="card"><div class="icon">💳</div><h3>3 · Paid Hosting</h3><p>Only when needed — for WordPress, business email or heavy traffic. Cost and renewal told upfront.</p></article>
     </div>
   </section>
 
@@ -990,7 +1016,7 @@ html.view-mobile .hero{padding:72px 6% 60px}
     <p class="lead">Demo first, approval at every step — nothing goes live without your OK.</p>
     <div class="steps">
       <article class="step"><h3>💬 Message</h3><p>Message me about your business. We discuss what your website needs — menu, store, booking or anything else.</p></article>
-      <article class="step"><h3>👀 Sample Pehle</h3><p>Hum pehle aap ke business ke naam ke saath chhota sample bana kar dikhate hain — Google Maps par aap ki dukaan dekh kar, jo kami nazar aye wo bhi saaf batate hain. Sample dekh kar phir baat hoti hai, koi pressure nahi.</p></article>
+      <article class="step"><h3>👀 Sample Pehle</h3><p>First, a free sample with your business name. No pressure — decide after you see it.</p></article>
       <article class="step"><h3>🤝 Advance</h3><p>Happy with the demo? Book your project with 50% advance. The rest is paid when your website is ready.</p></article>
       <article class="step"><h3>🚀 Website Live</h3><p>Your website is built, checked together, and published live. I guide you on how to use it.</p></article>
     </div>
@@ -1001,14 +1027,8 @@ html.view-mobile .hero{padding:72px 6% 60px}
     <h2>For Pakistan &amp; international clients</h2>
     <p class="lead">Simple English, clear price and timeline — agreed before we start.</p>
     <div class="split">
-      <article><p class="split-tag">Pakistan Clients</p><h3>Pakistan ke business ke liye</h3><p>Urdu mein seedhi baat, WhatsApp order/booking wali website, price pehle saaf.</p><ul><li>Basic <b>Rs. 9,999</b> · Standard <b>Rs. 19,999</b> · Premium <b>Rs. 39,999</b></li><li>50% advance, baqi website ready hone par</li><li>Free hosting par live, domain aap ke naam par</li></ul><a class="btn" href="#pricing">Pakistan Packages →</a></article>
-      <article><p class="split-tag">International Clients</p><h3>UK aur international ke liye</h3><p>Simple English mein saaf baat, scope aur time pehle likha hua, koi surprise nahi.</p><ul><li>Basic <b>$40</b> · Standard <b>$90</b> · Premium <b>$190</b></li><li>50% advance, baqi website ready hone par</li><li>Payoneer / bank transfer — tareeqa pehle tay</li></ul><a class="btn secondary" href="#contact">International Message →</a></article>
-    </div>
-    <div class="cards">
-      <article class="card"><div class="icon">🌍</div><h3>International Packages</h3><p>Basic $40, Standard $90, Premium $190. Booking 50% advance, baqi website ready hone par.</p><a class="card-link" href="#pricing">Packages dekho →</a></article>
-      <article class="card"><div class="icon">💬</div><h3>English Replies</h3><p>Saari baat simple English mein — scope, price aur time pehle saaf likha hota hai, baad mein koi surprise nahi.</p><a class="card-link" href="#contact">Message karo →</a></article>
-      <article class="card"><div class="icon">🏦</div><h3>Payment Saaf Tareeqay Se</h3><p>PayPal Pakistan mein nahi chalta, is liye payment Payoneer ya bank transfer se hoti hai — tareeqa kaam shuru hone se pehle tay ho jata hai.</p><a class="card-link" href="#contact">Payment poochho →</a></article>
-      <article class="card"><div class="icon">🚀</div><h3>Free Live Hosting</h3><p>Website GitHub Pages / Render par free live ho sakti hai. Apna domain chahiye to domain client ke naam par, kharcha client ka — saaf pehle bata kar.</p><a class="card-link" href="#pricing">Price dekho →</a></article>
+      <article><p class="split-tag">Pakistan Clients</p><h3>For businesses in Pakistan</h3><p>Clear talk in Urdu, WhatsApp order and booking built in, price fixed upfront.</p><ul><li>Basic <b>Rs. 9,999</b> · Standard <b>Rs. 19,999</b> · Premium <b>Rs. 39,999</b></li><li>50% advance, baqi website ready hone par</li><li>Free hosting par live, domain aap ke naam par</li></ul><a class="btn" href="#pricing">See Pakistan packages →</a></article>
+      <article><p class="split-tag">International Clients</p><h3>For UK & international clients</h3><p>Simple English, written scope and timeline — no surprises.</p><ul><li>Basic <b>$40</b> · Standard <b>$90</b> · Premium <b>$190</b></li><li>50% advance, baqi website ready hone par</li><li>Payoneer / bank transfer — tareeqa pehle tay</li></ul><a class="btn secondary" href="#contact">Message me →</a></article>
     </div>
   </section>
 
@@ -1028,7 +1048,7 @@ html.view-mobile .hero{padding:72px 6% 60px}
       </div>
       <div class="cards" style="align-content:start">
         <article class="card"><div class="icon">🎯</div><h3>Working style</h3><p>Simple language, clear updates, demo before decision, and approval before anything goes live.</p></article>
-        <article class="card"><div class="icon">📱</div><h3>Mobile-first</h3><p>Your customers are on their phones — every website is designed phone-first first.</p></article>
+        <article class="card"><div class="icon">📱</div><h3>Mobile-first</h3><p>Your customers are on their phones — every website is designed phone-first.</p></article>
         <article class="card"><div class="icon">🤝</div><h3>First clients welcome</h3><p>No fake reviews here. I am taking my first clients now with starter pricing — your project gets my full focus, and your honest review will be the first one featured.</p></article>
         <article class="card"><div class="icon">🌍</div><h3>Local &amp; international</h3><p>Pakistan packages in PKR, international packages in USD on request. English communication handled clearly.</p></article>
       </div>
@@ -1041,12 +1061,12 @@ html.view-mobile .hero{padding:72px 6% 60px}
     <h2>Why businesses choose Shadow</h2>
     <p class="lead">No fake promises — demo first, direct talk, work with your approval.</p>
     <div class="why">
-      <article class="card"><div class="why-num">01</div><h3>Demo First</h3><p>Sample pehle, free. Aap ke business ke naam ka sample dekh kar decide karo — pasand na aye to koi pressure nahi.</p><a class="card-link" href="#work">Demos dekho →</a></article>
-      <article class="card"><div class="why-num">02</div><h3>Honest Starter Pricing</h3><p>Saaf fixed price: Rs. 9,999 / 19,999 / 39,999, international $40 / $90 / $190. Chhupa kharcha nahi.</p><a class="card-link" href="#pricing">Packages dekho →</a></article>
-      <article class="card"><div class="why-num">03</div><h3>Mobile-First</h3><p>Seedhi baat, free hosting: website GitHub Pages / Render par free live, phone-first design aur test ke saath.</p><a class="card-link" href="#work">Live demos try karo →</a></article>
-      <article class="card"><div class="why-num">04</div><h3>Simple Language</h3><p>Urdu ya English — saaf updates, har step par approval, kuch bhi live aap ki marzi ke baghair nahi.</p><a class="card-link" href="#process">Process dekho →</a></article>
-      <article class="card"><div class="icon">⚡</div><h3>Fast &amp; Premium</h3><p>Dark premium look, smooth animations aur fast loading — business trusted lagta hai.</p><a class="card-link" href="#work">Kaam dekho →</a></article>
-      <article class="card"><div class="icon">🤝</div><h3>50% Advance Only</h3><p>Aadha pehle, aadha website ready hone par. Dono taraf ka bharosa barabar.</p><a class="card-link" href="#contact">Start karo →</a></article>
+      <article class="card"><div class="why-num">01</div><h3>Demo First</h3><p>See a free sample with your business name first. No pressure if you do not like it.</p><a class="card-link" href="#work">View demos →</a></article>
+      <article class="card"><div class="why-num">02</div><h3>Honest Starter Pricing</h3><p>Fixed prices: Rs. 9,999 / 19,999 / 39,999 · International $40 / $90 / $190. No hidden costs.</p><a class="card-link" href="#pricing">View packages →</a></article>
+      <article class="card"><div class="why-num">03</div><h3>Mobile-First</h3><p>Designed and tested phone-first, with free hosting to start.</p><a class="card-link" href="#work">Try live demos →</a></article>
+      <article class="card"><div class="why-num">04</div><h3>Simple Language</h3><p>Urdu or English — clear updates and your approval at every step.</p><a class="card-link" href="#process">See the process →</a></article>
+      <article class="card"><div class="why-num">05</div><h3>Fast &amp; Premium</h3><p>A premium look and fast loading that makes your business feel trusted.</p><a class="card-link" href="#work">View work →</a></article>
+      <article class="card"><div class="why-num">06</div><h3>50% Advance Only</h3><p>Half to start, half when your website is ready. Fair for both sides.</p><a class="card-link" href="#contact">Start now →</a></article>
     </div>
   </section>
 
@@ -1055,12 +1075,12 @@ html.view-mobile .hero{padding:72px 6% 60px}
     <h2>Businesses I build for</h2>
     <p class="lead">Bakery, salon, clinic or store — a website made for your work.</p>
     <div class="cards">
-      <article class="card"><div class="icon">🍽️</div><h3>Restaurants &amp; Cafes</h3><p>Online menu, location, timings aur WhatsApp order/booking buttons.</p><div class="tags"><span class="tag">Menu</span><span class="tag">Booking</span><span class="tag">WhatsApp</span></div><a class="card-link" href="#contact">Aisi website chahiye →</a></article>
-      <article class="card"><div class="icon">🥐</div><h3>Bakeries &amp; Home Bakers</h3><p>Cakes aur items ki gallery, prices aur WhatsApp par order — Fresh Bite demo jaisa.</p><div class="tags"><span class="tag">Gallery</span><span class="tag">Prices</span><span class="tag">Orders</span></div><a class="card-link" href="#contact">Aisi website chahiye →</a></article>
-      <article class="card"><div class="icon">🛒</div><h3>Online Stores &amp; Shops</h3><p>Products, cart, checkout aur cash on delivery — Nova Store demo jaisa.</p><div class="tags"><span class="tag">Store</span><span class="tag">Cart</span><span class="tag">COD</span></div><a class="card-link" href="#contact">Aisi website chahiye →</a></article>
-      <article class="card"><div class="icon">🏥</div><h3>Clinics &amp; Dentists</h3><p>Services, doctor profile, timings aur appointment booking section.</p><div class="tags"><span class="tag">Services</span><span class="tag">Appointment</span><span class="tag">Trust</span></div><a class="card-link" href="#contact">Aisi website chahiye →</a></article>
-      <article class="card"><div class="icon">💇</div><h3>Salons &amp; Gyms</h3><p>Services, price list, offers aur booking — style ke saath premium look.</p><div class="tags"><span class="tag">Price List</span><span class="tag">Offers</span><span class="tag">Booking</span></div><a class="card-link" href="#contact">Aisi website chahiye →</a></article>
-      <article class="card"><div class="icon">🎓</div><h3>Coaches &amp; Courses</h3><p>Landing page, pricing plans, FAQ aur signup form — SpeakEasy demo jaisa.</p><div class="tags"><span class="tag">Landing</span><span class="tag">Pricing</span><span class="tag">Signup</span></div><a class="card-link" href="#contact">Aisi website chahiye →</a></article>
+      <article class="card"><div class="icon">🍽️</div><h3>Restaurants &amp; Cafes</h3><p>Online menu, location, timings and WhatsApp order buttons.</p><div class="tags"><span class="tag">Menu</span><span class="tag">Booking</span><span class="tag">WhatsApp</span></div><a class="card-link" href="#contact">I want a website like this →</a></article>
+      <article class="card"><div class="icon">🥐</div><h3>Bakeries &amp; Home Bakers</h3><p>Cake gallery, prices and WhatsApp orders — like the Fresh Bite demo.</p><div class="tags"><span class="tag">Gallery</span><span class="tag">Prices</span><span class="tag">Orders</span></div><a class="card-link" href="#contact">I want a website like this →</a></article>
+      <article class="card"><div class="icon">🛒</div><h3>Online Stores &amp; Shops</h3><p>Products, cart, checkout and cash on delivery — like the Nova Store demo.</p><div class="tags"><span class="tag">Store</span><span class="tag">Cart</span><span class="tag">COD</span></div><a class="card-link" href="#contact">I want a website like this →</a></article>
+      <article class="card"><div class="icon">🏥</div><h3>Clinics &amp; Dentists</h3><p>Services, doctor profile, timings and appointment booking.</p><div class="tags"><span class="tag">Services</span><span class="tag">Appointment</span><span class="tag">Trust</span></div><a class="card-link" href="#contact">I want a website like this →</a></article>
+      <article class="card"><div class="icon">💇</div><h3>Salons &amp; Gyms</h3><p>Services, price list, offers and booking in a premium style.</p><div class="tags"><span class="tag">Price List</span><span class="tag">Offers</span><span class="tag">Booking</span></div><a class="card-link" href="#contact">I want a website like this →</a></article>
+      <article class="card"><div class="icon">🎓</div><h3>Coaches &amp; Courses</h3><p>Landing page, pricing plans, FAQ and signup — like the SpeakEasy demo.</p><div class="tags"><span class="tag">Landing</span><span class="tag">Pricing</span><span class="tag">Signup</span></div><a class="card-link" href="#contact">I want a website like this →</a></article>
     </div>
   </section>
 
@@ -1069,12 +1089,12 @@ html.view-mobile .hero{padding:72px 6% 60px}
     <h2>Extra features you can add</h2>
     <p class="lead">Add what you need — price quoted first, before any work.</p>
     <div class="cards">
-      <article class="card"><div class="icon">🔍</div><h3>SEO Setup</h3><p>Google par nazar aane ke liye titles, description aur basic search setup.</p><p class="addon-price">Add-on · Quote on request</p><a class="card-link" href="#contact">Ye add karna hai →</a></article>
-      <article class="card"><div class="icon">🤖</div><h3>AI Chatbot</h3><p>Website par chatbot jo customers ke aam sawalon ka jawab de — timings, prices, location.</p><p class="addon-price">Add-on · Quote on request</p><a class="card-link" href="#contact">Ye add karna hai →</a></article>
-      <article class="card"><div class="icon">💬</div><h3>WhatsApp Automation</h3><p>Order ya enquiry seedha WhatsApp par, ready-made message ke saath — ek tap mein.</p><p class="addon-price">Add-on · Quote on request</p><a class="card-link" href="#contact">Ye add karna hai →</a></article>
-      <article class="card"><div class="icon">🛠️</div><h3>Maintenance</h3><p>Monthly updates — naye items, prices, photos aur chhoti changes ki dekh bhaal.</p><p class="addon-price">Monthly · Quote on request</p><a class="card-link" href="#contact">Ye add karna hai →</a></article>
-      <article class="card"><div class="icon">🧰</div><h3>Custom Tools</h3><p>Calculator, booking form, invoice ya PDF tools — Multi Tools jaisi features aap ki website mein.</p><p class="addon-price">Add-on · Quote on request</p><a class="card-link" href="#contact">Ye add karna hai →</a></article>
-      <article class="card"><div class="icon">🎨</div><h3>Logo &amp; Branding</h3><p>Dark premium logo, colours aur social media cover — poori pehchan ek style mein.</p><p class="addon-price">Add-on · Quote on request</p><a class="card-link" href="#contact">Ye add karna hai →</a></article>
+      <article class="card"><div class="icon">🔍</div><h3>SEO Setup</h3><p>Titles, descriptions and basic setup so Google can find you.</p><p class="addon-price">Add-on · Quote on request</p><a class="card-link" href="#contact">Add this →</a></article>
+      <article class="card"><div class="icon">🤖</div><h3>AI Chatbot</h3><p>A chatbot that answers common questions — timings, prices, location.</p><p class="addon-price">Add-on · Quote on request</p><a class="card-link" href="#contact">Add this →</a></article>
+      <article class="card"><div class="icon">💬</div><h3>WhatsApp Automation</h3><p>Orders and enquiries straight to WhatsApp, in one tap.</p><p class="addon-price">Add-on · Quote on request</p><a class="card-link" href="#contact">Add this →</a></article>
+      <article class="card"><div class="icon">🛠️</div><h3>Maintenance</h3><p>Monthly updates for items, prices, photos and small changes.</p><p class="addon-price">Monthly · Quote on request</p><a class="card-link" href="#contact">Add this →</a></article>
+      <article class="card"><div class="icon">🧰</div><h3>Custom Tools</h3><p>Calculators, booking forms, invoices and PDF tools on your website.</p><p class="addon-price">Add-on · Quote on request</p><a class="card-link" href="#contact">Add this →</a></article>
+      <article class="card"><div class="icon">🎨</div><h3>Logo &amp; Branding</h3><p>Premium logo, colours and social cover in one consistent style.</p><p class="addon-price">Add-on · Quote on request</p><a class="card-link" href="#contact">Add this →</a></article>
     </div>
   </section>
 
@@ -1086,9 +1106,9 @@ html.view-mobile .hero{padding:72px 6% 60px}
     <div class="invoice-wrap">
       <form class="invoice-form" id="invoiceForm" autocomplete="off">
         <div class="ai-box">
-          <label for="aiText" style="margin-top:0">🤖 AI Smart Fill — client ka message paste karo</label>
+          <label for="aiText" style="margin-top:0">✨ Smart Fill — client ka message paste karo</label>
           <textarea id="aiText" placeholder="Misal: Assalam-o-Alaikum, main Ahmed hun, mujhe Standard package chahiye, advance 10000 de dunga"></textarea>
-          <div class="invoice-actions"><button type="button" class="btn" id="aiFillBtn">🤖 AI se bharo</button></div>
+          <div class="invoice-actions"><button type="button" class="btn" id="aiFillBtn">✨ Auto bharo</button></div>
           <small style="color:var(--muted)">Smart fill package, advance aur naam pehchanne ki koshish karta hai — bhejne se pehle check kar lena.</small>
         </div>
         <label for="invClient">Client ka naam *</label>
@@ -1198,7 +1218,7 @@ html.view-mobile .hero{padding:72px 6% 60px}
 
 <footer>
   <a class="logo" href="#top">SHADOW<span>.</span></a>
-  <p style="margin-top:10px">© 2026 Shadow · Website Designer &amp; Developer · Pakistan &amp; International<br>
+  <p style="margin-top:10px">© 2027 Shadow · Website Designer &amp; Developer · Pakistan &amp; International<br>
   Premium websites starting Rs. 9,999 · International $40 se shuru · Demo first, then decide<br>Privacy: contact maloomat sirf jawab aur kaam ke liye istemal hoti hai, bechi nahi jati. Terms: scope, price, 50% advance aur revisions kaam shuru hone se pehle saaf tay hote hain.</p>
 </footer>
 <a class="float-contact" href="mailto:shadowwebdesign.pk@gmail.com?subject=Free%20website%20sample%20chahiye" aria-label="Email karo, free sample ke liye">✉️ Free Sample</a>
@@ -1359,7 +1379,7 @@ document.querySelectorAll('[data-package]').forEach(function(a){
     var name=$('aiText').value.match(/(?:main|mera naam|i am|my name is)\s+([A-Za-z]{2,20})/i);
     if(name&&!$('invClient').value.trim()){$('invClient').value=name[1];found.push('naam');}
     render();
-    $('invMsg').textContent=found.length?('AI ne bhar diya: '+found.join(', ')+'. Check karke print/copy karo.'):'Kuch pehchana nahi gaya — package ka naam likh kar try karo, misal: Standard package, advance 10000.';
+    $('invMsg').textContent=found.length?('Auto bhar diya: '+found.join(', ')+'. Check karke print/copy karo.'):'Kuch pehchana nahi gaya — package ka naam likh kar try karo, misal: Standard package, advance 10000.';
   });
   render();
 })();
