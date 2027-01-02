@@ -607,6 +607,55 @@ h2{font-size:clamp(32px,4.6vw,48px);line-height:1.12;letter-spacing:-.025em;marg
 }
 html.view-mobile section{padding:64px 6%}
 html.view-mobile .hero{padding:72px 6% 60px}
+
+/* ===== Theme buttons layer style 2027-01-02 ===== */
+.theme-bar{
+  position:relative;isolation:isolate;
+  background:linear-gradient(145deg,var(--surface2),var(--surface));
+  border:1px solid var(--gold);border-radius:18px;
+  box-shadow:0 1px 0 rgba(255,255,255,.08) inset,0 10px 24px rgba(0,0,0,.35),0 22px 44px rgba(0,0,0,.28);
+  padding:12px 14px;gap:10px;
+}
+.theme-bar::before{
+  content:"";position:absolute;inset:5px;border-radius:13px;z-index:-1;
+  border:1px solid var(--line2);background:color-mix(in srgb,var(--surface) 55%,transparent);
+  pointer-events:none;
+}
+.theme-label{text-shadow:0 1px 0 rgba(0,0,0,.35)}
+.theme-btn{
+  position:relative;min-height:48px;padding:9px 15px;border-radius:999px;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--surface2) 82%,#fff 6%),var(--surface));
+  border:1px solid var(--line2);
+  box-shadow:0 1px 0 rgba(255,255,255,.10) inset,0 -8px 14px rgba(0,0,0,.18) inset,0 6px 14px rgba(0,0,0,.30),0 12px 24px rgba(0,0,0,.18);
+  transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease,background .16s ease;
+}
+.theme-btn i{
+  width:22px;height:22px;border:2px solid rgba(255,255,255,.55);
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--surface) 70%,transparent),0 0 0 4px var(--line2),0 4px 10px rgba(0,0,0,.35),inset 0 2px 4px rgba(255,255,255,.45);
+}
+@media(hover:hover){
+  .theme-btn:hover{transform:translateY(-2px);border-color:var(--gold);
+    box-shadow:0 1px 0 rgba(255,255,255,.14) inset,0 -8px 14px rgba(0,0,0,.14) inset,0 10px 20px rgba(0,0,0,.34),0 18px 32px rgba(0,0,0,.22)}
+}
+.theme-btn:active{transform:translateY(1px) scale(.98);
+  box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 3px 8px rgba(0,0,0,.30)}
+.theme-btn.active{
+  background:linear-gradient(180deg,color-mix(in srgb,var(--gold) 88%,#fff 12%),var(--gold));
+  color:var(--accent-ink);border-color:var(--gold);
+  box-shadow:0 1px 0 rgba(255,255,255,.35) inset,0 -10px 16px rgba(0,0,0,.16) inset,0 10px 22px rgba(0,0,0,.34),0 0 0 3px color-mix(in srgb,var(--gold) 28%,transparent);
+}
+.theme-btn.active i{box-shadow:0 0 0 3px rgba(255,255,255,.35),0 0 0 4px rgba(0,0,0,.18),0 4px 10px rgba(0,0,0,.30),inset 0 2px 4px rgba(255,255,255,.5)}
+.theme-btn.mode-btn{
+  background:linear-gradient(180deg,color-mix(in srgb,var(--gold) 88%,#fff 12%),var(--gold));
+  box-shadow:0 1px 0 rgba(255,255,255,.35) inset,0 -10px 16px rgba(0,0,0,.16) inset,0 10px 22px rgba(0,0,0,.34);
+}
+.theme-btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:640px){
+  .theme-bar{padding:10px 11px;gap:8px;border-radius:16px}
+  .theme-btn{padding:8px 12px;min-height:48px}
+  .theme-btn i{width:20px;height:20px}
+}
+@media(prefers-reduced-motion:reduce){.theme-btn{transition:none}}
 </style>
 <!-- theme-panel-v2 2026-12-31: Theme badlo panel header mein sticky, samne nazar aaye -->
 </head>
