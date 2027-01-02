@@ -45,7 +45,7 @@ if(md==='day'||md==='night')document.documentElement.setAttribute('data-mode',md
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{font-family:Inter,system-ui,Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,Helvetica,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
 a{color:inherit}
 ::selection{background:var(--gold);color:#111827}
 #progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold3));z-index:60}
@@ -227,7 +227,7 @@ html.js .reveal.in{opacity:1;transform:none}
 .invoice-wrap{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
 .invoice-form,.invoice-preview{background:var(--panel);border:1px solid var(--line2);border-radius:var(--radius);padding:26px}
 .invoice-form label{display:block;font-size:13.5px;color:var(--muted);font-weight:700;margin:14px 0 6px}
-.invoice-form input,.invoice-form select,.invoice-form textarea{width:100%;min-height:48px;padding:11px 13px;border-radius:11px;border:1px solid var(--line2);background:#0b1220;color:var(--text);font:inherit;font-size:15px}
+.invoice-form input,.invoice-form select,.invoice-form textarea{width:100%;min-height:48px;padding:11px 13px;border-radius:11px;border:1px solid var(--line2);background:#0b1220;color:var(--text);font:inherit;font-size:16px}
 .invoice-form textarea{min-height:84px;resize:vertical}
 .invoice-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .invoice-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
@@ -496,7 +496,7 @@ html.view-mobile .theme-bar{flex-wrap:nowrap}
 .try-result b{display:block;font-size:26px;margin:6px 0 8px}
 .try-result p{color:var(--muted);font-size:15px;margin-bottom:18px}
 .try-label{display:block;font-size:13.5px;color:var(--muted);font-weight:700;margin:16px 0 6px}
-.try-box input,.try-box select{width:100%;min-height:48px;padding:11px 13px;border-radius:6px;border:1px solid var(--line2);background:var(--bg);color:var(--text);font:inherit;font-size:15px}
+.try-box input,.try-box select{width:100%;min-height:48px;padding:11px 13px;border-radius:6px;border:1px solid var(--line2);background:var(--bg);color:var(--text);font:inherit;font-size:16px}
 .sample-site{margin-top:20px;border:1px solid var(--line2);background:var(--bg);padding:22px;transition:background .35s ease}
 .sample-top{display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line2);padding-bottom:14px}
 .sample-top span:first-child{font-weight:900;letter-spacing:.06em;word-break:break-word}
@@ -537,6 +537,36 @@ html.view-mobile .try-opt{flex:1 1 100%}
 @media(max-width:640px){.split{grid-template-columns:1fr}.split>article{padding:24px}.float-contact{right:14px;bottom:80px;padding:12px 17px}}
 html.view-mobile .split{grid-template-columns:1fr}
 @media print{.float-contact{display:none!important}}
+
+/* ===== Combined update 2027-01-02: CSS fixes + Backend/Hosting/Roadmap ===== */
+:root{color-scheme:dark;accent-color:#d9a441}
+html[data-mode="day"]{color-scheme:light}
+h1,h2{text-wrap:balance}
+p{text-wrap:pretty}
+.float-contact{bottom:calc(86px + env(safe-area-inset-bottom,0px));right:calc(18px + env(safe-area-inset-right,0px))}
+@media(max-width:640px){.float-contact{bottom:calc(80px + env(safe-area-inset-bottom,0px));right:calc(14px + env(safe-area-inset-right,0px))}}
+@media(min-width:821px){html{scrollbar-width:thin;scrollbar-color:#d9a441 var(--bg)}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:var(--bg)}::-webkit-scrollbar-thumb{background:#d9a441;border-radius:8px;border:2px solid var(--bg)}}
+@media(hover:none){
+  .card:hover,.step:hover,.btn:hover,.price-card.featured:hover{transform:none!important}
+  .card:hover{box-shadow:none}
+}
+.tech-badges{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 6px}
+.tech-badge{border:1px solid var(--line2);border-radius:999px;padding:9px 14px;font-size:14px;font-weight:800;background:var(--surface)}
+.tech-badge small{display:block;color:var(--muted);font-weight:600;font-size:12px}
+.tech-badge b{color:var(--gold)}
+.roadmap{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line2);border:1px solid var(--line2);margin-top:22px}
+.roadmap a{background:var(--surface);padding:20px;text-decoration:none}
+.roadmap a:hover{background:var(--surface2)}
+.roadmap span{color:var(--gold);font-size:12px;font-weight:900;letter-spacing:.14em}
+.roadmap h3{font-size:17px;margin:6px 0}
+.roadmap p{color:var(--muted);font-size:14px}
+@media(max-width:820px){.roadmap{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.roadmap{grid-template-columns:1fr}}
+html.view-mobile .roadmap{grid-template-columns:1fr}
+.enquiry-form{display:grid;gap:12px;margin-top:16px}
+.enquiry-form label{font-size:13.5px;color:var(--muted);font-weight:700}
+.enquiry-form input,.enquiry-form select,.enquiry-form textarea{width:100%;min-height:48px;padding:11px 13px;border-radius:8px;border:1px solid var(--line2);background:var(--bg);color:var(--text);font:inherit;font-size:16px}
+.sample-label{display:inline-block;border:1px dashed var(--gold);color:var(--gold);border-radius:999px;padding:4px 12px;font-size:12px;font-weight:900;letter-spacing:.12em}
 </style>
 <!-- theme-panel-v2 2026-12-31: Theme badlo panel header mein sticky, samne nazar aaye -->
 </head>
@@ -554,6 +584,7 @@ html.view-mobile .split{grid-template-columns:1fr}
     <a href="#services">Services</a>
     <a href="#work">Projects</a>
     <a href="#skills">Skills</a>
+    <a href="#backend">Backend/Hosting</a>
     <a href="#try">Live Try</a>
     <a href="#pricing">Pricing</a>
     <a href="#process">Process</a>
@@ -733,6 +764,44 @@ html.view-mobile .split{grid-template-columns:1fr}
   </section>
 
 
+  <section id="backend" class="reveal">
+    <p class="kicker">Backend Options · Honest Labels</p>
+    <h2>Login, database aur form backend — jab zaroorat ho</h2>
+    <p class="lead">Sach wali baat: is portfolio website par backend live nahi chal raha. Neeche woh options hain jo client ki zaroorat par Premium package mein lag sakte hain — pehle scope aur hosting tay hota hai, phir kaam.</p>
+    <div class="tech-badges" aria-label="Tech options honest labels">
+      <span class="tech-badge"><b>HTML / CSS / JavaScript</b><small>Roz use — har website ki bunyaad</small></span>
+      <span class="tech-badge"><b>Next.js + AI</b><small>Demo ready</small></span>
+      <span class="tech-badge"><b>Node.js / Express</b><small>Client need par option</small></span>
+      <span class="tech-badge"><b>MongoDB / MySQL</b><small>Client need par option</small></span>
+      <span class="tech-badge"><b>Python / C++</b><small>Client need par option</small></span>
+      <span class="tech-badge"><b>Firebase / Supabase</b><small>Client need par option</small></span>
+      <span class="tech-badge"><b>SSL / HTTPS</b><small>Hosting ke saath shamil</small></span>
+    </div>
+    <div class="cards">
+      <article class="card"><div class="icon">🔐</div><h3>Login System</h3><p>Customer ya staff login chahiye ho to secure login lag sakta hai. Passwords kabhi plain text mein save nahi hote.</p></article>
+      <article class="card"><div class="icon">🗄️</div><h3>Database</h3><p>Orders, bookings ya products save karne ke liye database option — MongoDB, MySQL, Firebase ya Supabase, jo client ke kaam ke liye sahi ho.</p></article>
+      <article class="card"><div class="icon">📩</div><span class="sample-label">SAMPLE DEMO</span><h3>Enquiry Form Demo</h3>
+        <p>Ye sirf demo hai: form bharo, entry isi browser mein save hogi, kahin bheji nahi jayegi. Asal website mein ye form client ke email/WhatsApp ya database se jurta hai.</p>
+        <form class="enquiry-form" id="enquiryDemoForm" autocomplete="off">
+          <div><label for="eqName">Aap ka naam</label><input id="eqName" type="text" maxlength="60" placeholder="Misal: Ahmed" required></div>
+          <div><label for="eqNeed">Kya chahiye?</label><select id="eqNeed"><option>Small business website</option><option>Online store</option><option>Login / database wala system</option><option>Dashboard / tools</option></select></div>
+          <div><label for="eqMsg">Message</label><textarea id="eqMsg" maxlength="300" placeholder="Apne business ke baare mein likhein"></textarea></div>
+          <button type="submit" class="btn">Demo entry save karo</button>
+          <p id="eqStatus" role="status" aria-live="polite" style="color:var(--muted);font-size:14px"></p>
+        </form>
+      </article>
+    </div>
+    <div class="roadmap" aria-label="Skills roadmap">
+      <a href="demo-landing-page/"><span>STEP 01</span><h3>🎨 Design</h3><p>Premium look, mobile-first. Landing demo dekho →</p></a>
+      <a href="demo-small-business/"><span>STEP 02</span><h3>🌐 Website</h3><p>Menu, gallery, WhatsApp order. Bakery demo →</p></a>
+      <a href="demo-online-store/"><span>STEP 03</span><h3>🛒 Online Store</h3><p>Products, cart, COD flow. Store demo →</p></a>
+      <a href="demo-api-tools/"><span>STEP 04</span><h3>📊 Dashboard / Tools</h3><p>Invoice, reports, live data tools. Tools demo →</p></a>
+      <a href="#backend"><span>STEP 05</span><h3>⚙️ Backend Options</h3><p>Login/database client need par, honest scope ke saath.</p></a>
+    </div>
+    <p class="sec-note"><b>GitHub handover:</b> website ka code GitHub par version history ke saath mehfooz rehta hai, aur kaam ke aakhir mein client ko handover guidance milti hai — website client ke apne naam par hoti hai.</p>
+  </section>
+
+
   <section id="try" class="reveal">
     <p class="kicker">Live Try Karo · Free</p>
     <h2>Apni website ka andaza abhi lagao</h2>
@@ -811,6 +880,18 @@ html.view-mobile .split{grid-template-columns:1fr}
         <ul><li>Products, cart &amp; checkout flow</li><li>Cash on delivery setup</li><li>Orders view</li><li>Handover guidance</li><li>3 revisions</li></ul>
         <div class="actions" style="justify-content:flex-start"><a class="btn secondary" href="#contact" data-package="Premium">Choose Premium →</a></div>
       </article>
+    </div>
+  </section>
+
+
+  <section id="hosting" class="reveal">
+    <p class="kicker">Hosting Options</p>
+    <h2>Hosting ka kharcha — pehle saaf, baad mein koi surprise nahi</h2>
+    <p class="lead">Website lagane ke teen raste hain. Jo bhi chunein, domain aur hosting hamesha client ke apne naam par hota hai, aur har kharcha pehle bata kar hota hai.</p>
+    <div class="cards">
+      <article class="card"><div class="icon">🆓</div><h3>1 · Free Hosting</h3><p>GitHub Pages ya Cloudflare Pages par website free live ho sakti hai, SSL (HTTPS) shamil. Chhote business ki website ke liye yehi pehla option hai.</p></article>
+      <article class="card"><div class="icon">🌍</div><h3>2 · Apna Domain</h3><p>Apna naam wala address (misal: aapkidukaan.com) chahiye to domain ka kharcha client ka hota hai, seedha provider ko, client ke apne naam par. Main step-by-step guide kar dunga.</p></article>
+      <article class="card"><div class="icon">💳</div><h3>3 · Paid Hosting</h3><p>Sirf zaroorat par — WordPress, business email ya zyada traffic ho to. Kharcha client ke paisay se, renewal ki tareekh aur qeemat pehle bata kar. Bina zaroorat paid hosting nahi bechta.</p></article>
     </div>
   </section>
 
@@ -998,7 +1079,8 @@ html.view-mobile .split{grid-template-columns:1fr}
       <details><summary>Kya pehle free sample / consultation mil sakta hai?</summary><p>Han, bilkul free. Email par apne business ka naam aur kaam bata dein — main chhota sample bana kar dikha dunga. Pasand aye to aage baat hogi, na aye to koi pressure aur koi kharcha nahi.</p></details>
       <details><summary>How much does a website cost?</summary><p>Starter packages: Basic Rs. 9,999 (one-page), Standard Rs. 19,999 (small business, up to 5 sections), Premium Rs. 39,999 (online store / advanced). International: Basic $40, Standard $90, Premium $190.</p></details>
       <details><summary>How do I start?</summary><p>Message me about your business. I will show you a demo first. If you like it, we book with 50% advance and I start building. The remaining 50% is paid when your website is ready.</p></details>
-      <details><summary>Do I pay for domain and hosting?</summary><p>Yes — domain (your website name) and hosting are paid by you, directly to the provider, so they stay in your name and under your control. I guide you through it step by step.</p></details>
+      <details><summary>Do I pay for domain and hosting? Hosting ka kharcha kitna hoga?</summary><p>Free hosting (GitHub Pages / Cloudflare Pages, SSL shamil) par website bina hosting kharche ke live ho sakti hai. Apna domain chahiye to domain ka kharcha aap ka hota hai, seedha provider ko, aap ke apne naam par. Paid hosting sirf zaroorat par (WordPress, business email, zyada traffic) aur renewal pehle bata kar. Main har step guide kar dunga.</p></details>
+      <details><summary>Login / database lag sakta hai?</summary><p>Han, Premium package mein client ki zaroorat par login system aur database (Node.js/Express, MongoDB/MySQL, Firebase ya Supabase) lag sakta hai. Is ke liye client ke naam ki hosting chahiye hoti hai, scope aur kharcha kaam shuru hone se pehle saaf tay hota hai.</p></details>
       <details><summary>Will my website work on mobile?</summary><p>Yes. Every website is designed mobile-first and checked on phone sizes before launch.</p></details>
       <details><summary>Can customers order on WhatsApp from my website?</summary><p>Yes. I add WhatsApp order / booking buttons so customers can message you in one tap — perfect for cafes, bakeries and shops.</p></details>
       <details><summary>Can you make an online store with cash on delivery?</summary><p>Yes, that is the Premium package — products, cart, checkout flow and cash on delivery setup, like the Nova Store demo above.</p></details>
@@ -1306,6 +1388,28 @@ document.querySelectorAll('[data-package]').forEach(function(a){
   });
 })();
 
+</script>
+
+<script>
+(function(){
+  var form=document.getElementById('enquiryDemoForm');
+  if(!form)return;
+  var status=document.getElementById('eqStatus');
+  function count(){try{return (JSON.parse(localStorage.getItem('shadow-enquiry-demo')||'[]')).length;}catch(e){return 0;}}
+  if(count()>0)status.textContent='Is browser mein '+count()+' demo entry save hai. Ye kahin bheji nahi gayi.';
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var name=document.getElementById('eqName').value.trim();
+    if(!name){status.textContent='Pehle apna naam likhein.';return;}
+    var entry={name:name.slice(0,60),need:document.getElementById('eqNeed').value,msg:document.getElementById('eqMsg').value.trim().slice(0,300),at:new Date().toISOString()};
+    try{
+      var list=JSON.parse(localStorage.getItem('shadow-enquiry-demo')||'[]');
+      list.push(entry);localStorage.setItem('shadow-enquiry-demo',JSON.stringify(list.slice(-20)));
+      status.textContent='Shukriya '+entry.name+'! Demo entry isi browser mein save ho gayi ('+list.length+'). Asal kaam ke liye email kar dein.';
+    }catch(e){status.textContent='Demo entry save nahi ho saki, browser storage band hai.';}
+    form.reset();
+  });
+})();
 </script>
 </body>
 </html>
